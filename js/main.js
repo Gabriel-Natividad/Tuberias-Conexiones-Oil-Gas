@@ -1,12 +1,57 @@
 const heroSlides = [
-    { image: "images/gas/alta.png", title: "Especialistas en Alta Presión", subtitle: "Fluidos, Gas y Vapor", description: "Soluciones innovadoras para la industria petrolera." },
-    { image: "images/gas/4.jpeg", title: "Suministros para la Industria Petrolera", subtitle: "Calidad y Certificación", description: "Productos de acero de la más alta calidad." },
-    { image: "images/fabri.jpeg", title: "Fabricación y Suministro", subtitle: "Entregas Verificadas", description: "Tuberías y válvulas con estándares internacionales." }
+    {
+        image: "images/gas/1.png",
+        title: "Fabricación Industrial Especializada",
+        subtitle: "Maquinado, Soldadura y Conexiones",
+        description: "Soluciones integrales para los sectores petrolero, industrial y energético."
+    },
+    {
+        image: "images/gas/2.png",
+        title: "Sistemas Contra Incendio",
+        subtitle: "Seguridad Operativa",
+        description: "Fabricación y mantenimiento de equipos para protección industrial."
+    },
+    {
+        image: "images/gas/3.png",
+        title: "Coberturas",
+        subtitle: "Experiencia Comprobada",
+        description: "Participación en proyectos industriales de alta complejidad."
+    },
+    {
+        image: "images/gas/4.png",
+        title: "Maquinado de Precisión",
+        subtitle: "Alta Ingeniería",
+        description: "Fabricación y recuperación de componentes críticos para la industria."
+    },
+    {
+        image: "images/gas/5.png",
+        title: "Equipos Industriales",
+        subtitle: "Calidad Certificada",
+        description: "Procesos bajo estándares de calidad para aplicaciones de alta exigencia."
+    },
+    {
+        image: "images/gas/6.png",
+        title: "Fabricación y Montaje",
+        subtitle: "Soluciones Integrales",
+        description: "Diseño, fabricación y puesta en operación de sistemas industriales."
+    },
+    {
+        image: "images/gas/7.png",
+        title: "Industria Naval",
+        subtitle: "Mantenimiento Especializado",
+        description: "Servicios para embarcaciones e infraestructura marítima."
+    },
+    {
+        image: "images/gas/8.png",
+        title: "Proyectos de Alto Desempeño",
+        subtitle: "Compromiso y Calidad",
+        description: "Más de 15 años respaldando operaciones industriales estratégicas."
+    }
 ];
 
 const services = [
     { img: "images/gas/oilgas.jpeg", title: "FLUIDOS, GAS Y VAPOR", text: "Especialistas en alta presión.", pdf: "pdf/docs/catalago.pdf" },
-    { img: "images/fabri.jpeg", title: "FABRICACIONES", text: "Suministros según normas vigentes.", pdf: "pdf/docs/catalogo_fabricacion.pdf" },
+    { img: "images/gas/1.jpeg", title: "FABRICACIONES", text: "Suministros según normas vigentes.", pdf: "pdf/docs/catalogo_fabricacion.pdf" },
     { img: "images/productos/9.jpeg", title: "PRODUCTOS", text: "Entregas extremadamente verificadas.", pdf: "pdf/docs/catalogo_producto.pdf" }
 ];
 

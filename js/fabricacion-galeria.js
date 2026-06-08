@@ -193,7 +193,62 @@ const galeriaFabricaciones = [
         img: "images/galeria/8.png",
         category: "tuberia",
         titulo:"",
-        especificacion:"",}
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/31.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/32.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",  
+    },
+    {
+        img: "images/galeria/33.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/34.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/35.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/36.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/37.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/38.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
+    {
+        img: "images/galeria/39.png",
+        category: "tuberia",
+        titulo:"",
+        especificacion:"",
+    },
 ];
 
 let currentGallery = galeriaFabricaciones;
