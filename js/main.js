@@ -1,5 +1,11 @@
 const heroSlides = [
     {
+        image: "images/favicon2.png",
+        title:"",
+        subtitle:"",
+        description:"",
+    },
+    {
         image: "images/gas/1.png",
         title: "Fabricación Industrial Especializada",
         subtitle: "Maquinado, Soldadura y Conexiones",
@@ -46,6 +52,12 @@ const heroSlides = [
         title: "Proyectos de Alto Desempeño",
         subtitle: "Compromiso y Calidad",
         description: "Más de 15 años respaldando operaciones industriales estratégicas."
+    },
+    {
+        image:"images/logo2.png",
+        title:"",
+        subtitle:"",
+        description:"",
     }
 ];
 
