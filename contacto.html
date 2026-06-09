@@ -184,12 +184,18 @@
             </div>
             <div class="col-lg-6" data-aos="fade-left">
                 <div class="map-wrapper bg-white rounded-4 shadow overflow-hidden">
-                    <h3 class="p-4 pb-0 mb-0">Ubicación</h3>
-                    <p class="px-4 text-muted">Periférico Carlos Pellicer Cámara No. 619, Villahermosa</p>
+                    <div class="d-flex justify-content-between align-items-center p-4 pb-0">
+                        <h3 class="mb-0">Ubicación</h3>
+                        <div class="btn-group">
+                            <button class="btn btn-sm btn-outline-primary active-location" data-location="office">Oficina</button>
+                            <button class="btn btn-sm btn-outline-primary" data-location="workshop">Taller</button>
+                        </div>
+                    </div>
+                    <p class="px-4 pt-2 text-muted location-address" id="locationAddress">Periférico Carlos Pellicer Cámara No. 619, Villahermosa</p>
                     <div id="map" style="height: 400px; width: 100%;"></div>
                     <div class="p-4 text-center">
-                        <a href="https://maps.google.com/?q=Periférico+Carlos+Pellicer+Cámara+619+Villahermosa" target="_blank" class="btn btn-outline-custom">
-                            <i class="fas fa-external-link-alt me-2"></i> Ver en Google Maps
+                        <a href="#" id="mapsDirectionLink" target="_blank" class="btn btn-outline-custom">
+                            <i class="fas fa-external-link-alt me-2"></i> Cómo llegar
                         </a>
                     </div>
                 </div>

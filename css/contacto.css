@@ -267,3 +267,46 @@
 .navbar-nav {
     align-items: center;
 }
+/* Botones de ubicación en mapa */
+.btn-group .btn-outline-primary {
+    border-color: #ff5203;
+    color: #ff5203;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-group .btn-outline-primary:hover,
+.btn-group .btn-outline-primary.active-location {
+    background-color: #ff5203;
+    border-color: #ff5203;
+    color: white;
+}
+
+.btn-maps {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 0.85rem;
+    color: #ff5203;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-maps:hover {
+    color: #e04600;
+    text-decoration: underline;
+}
+
+.custom-marker {
+    background: transparent;
+    border: none;
+}
+
+#map {
+    transition: all 0.3s ease;
+}
+
+.location-address {
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
