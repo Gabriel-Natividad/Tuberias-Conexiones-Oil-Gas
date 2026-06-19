@@ -1,0 +1,182 @@
+.oferta-header {
+    background: linear-gradient(135deg, #0a2e1a 0%, #1a4a2e 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+.oferta-header h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.oferta-header .lead {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.breadcrumb-item a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.breadcrumb-item a:hover {
+    color: #ff5203;
+}
+
+.breadcrumb-item.active {
+    color: white;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255,255,255,0.6);
+    content: "›";
+}
+
+.razones-section {
+    background: white;
+}
+
+.razon-card {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: var(--transition);
+    height: 100%;
+    border: 1px solid #f0f0f0;
+}
+
+.razon-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    background: white;
+    border-color: #ff5203;
+}
+
+.razon-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(255,82,3,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.razon-icon i {
+    font-size: 32px;
+    color: #ff5203;
+}
+
+.razon-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.razon-card p {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.postulacion-section {
+    background: var(--light-gray);
+}
+
+.pasos-list {
+    padding-right: 20px;
+}
+
+.paso-item {
+    gap: 15px;
+}
+
+.paso-numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    background: #ff5203;
+    color: white;
+    font-weight: 700;
+    border-radius: 50%;
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.paso-item h5 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.paso-item p {
+    color: var(--gray);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.postulacion-card {
+    border: 2px solid rgba(255,82,3,0.1);
+}
+
+.postulacion-card h3 {
+    color: var(--dark);
+}
+
+.valores-section {
+    background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+}
+
+.valor-card {
+    padding: 20px;
+    transition: var(--transition);
+    border-radius: 16px;
+}
+
+.valor-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.05);
+}
+
+@media (max-width: 768px) {
+    .oferta-header {
+        padding: 60px 0;
+    }
+    
+    .oferta-header h1 {
+        font-size: 2rem;
+    }
+    
+    .oferta-header .lead {
+        font-size: 1rem;
+    }
+    
+    .razon-card {
+        padding: 25px 15px;
+    }
+    
+    .paso-item {
+        gap: 12px;
+    }
+    
+    .paso-numero {
+        min-width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+    
+    .postulacion-card {
+        padding: 30px 20px !important;
+    }
+}
