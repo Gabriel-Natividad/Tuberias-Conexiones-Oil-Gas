@@ -6,6 +6,12 @@ const heroSlides = [
         description:"",
     },
     {
+        image: "images/gas/11.png",
+        title: "Oil & Gas Services",
+        subtitle: "Especialistas en Alta Presión, Fluidos, Gas y Vapor",
+        description: "Fabricación, maquinado, soldadura, mantenimiento y soluciones industriales para el sector energético."
+    },
+    {
         image: "images/gas/1.png",
         title: "Fabricación Industrial Especializada",
         subtitle: "Maquinado, Soldadura y Conexiones",
@@ -54,6 +60,30 @@ const heroSlides = [
         description: "Más de 15 años respaldando operaciones industriales estratégicas."
     },
     {
+        image: "images/gas/9.png",
+        title: "Maquinado de Precisión",
+        subtitle: "Fabricación Industrial Especializada",
+        description: "Procesos de torneado, roscado y mecanizado para componentes de alta exigencia."
+    },
+    {
+        image: "images/gas/10.png",
+        title: "Fabricación Metálica",
+        subtitle: "Soluciones a la Medida",
+        description: "Diseño y fabricación de estructuras, equipos y componentes industriales."
+    },
+    {
+        image: "images/gas/12.png",
+        title: "Servicios en Campo",
+        subtitle: "Cobertura Nacional",
+        description: "Personal capacitado para supervisión, instalación y mantenimiento industrial."
+    },
+    {
+        image: "images/gas/13.png",
+        title: "Operaciones Industriales",
+        subtitle: "Seguridad y Calidad",
+        description: "Experiencia comprobada en proyectos industriales y energéticos."
+    },
+    {
         image:"images/logo2.png",
         title:"",
         subtitle:"",
@@ -85,8 +115,11 @@ function renderHero() {
                 <div class="hero-content">
                     <h1>${slide.title}</h1>
                     <p>${slide.description}</p>
-                    <a href="contacto.html" class="btn btn-primary-custom me-3">Contactar</a>
-                    <a href="pdf/docs/catalogo_fabricacion.pdf" class="btn btn-outline-custom">Catálogo</a>
+                    <div class="hero-buttons">
+                        <a href="contacto.html" class="btn btn-primary-custom me-3">Contactar</a>
+                        <a href="pdf/docs/catalogo_fabricacion.pdf" class="btn btn-outline-custom">Catálogo Fabricación</a>
+                        <a href="pdf/docs/catalogo_productos.pdf" class="btn btn-outline-custom">Catálogo Producto</a>
+                    </div>
                 </div>
             </div>
         </div>

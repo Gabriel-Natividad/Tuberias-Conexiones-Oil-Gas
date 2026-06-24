@@ -18,7 +18,6 @@
     background: white;
     border-radius: 20px;
     padding: 35px 25px;
-    text-align: center;
     transition: var(--transition);
     height: 100%;
     box-shadow: var(--shadow-sm);
@@ -28,6 +27,7 @@
     transform: translateY(-8px);
     box-shadow: var(--shadow-lg);
 }
+
 .info-icon {
     width: 70px;
     height: 70px;
@@ -42,20 +42,97 @@
     font-size: 32px;
     color: var(--primary);
 }
+
 .info-card h4 {
-    margin-bottom: 15px;
-    font-size: 1.3rem;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: var(--dark);
+    border-bottom: 2px solid rgba(255,82,3,0.15);
+    padding-bottom: 12px;
 }
-.info-card p {
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #f8f9fa;
     color: var(--gray);
-    margin-bottom: 5px;
-}
-.info-card a {
-    color: var(--primary);
     text-decoration: none;
+    transition: var(--transition);
+    font-size: 0.85rem;
+    word-break: break-word;
 }
-.info-card a:hover {
-    text-decoration: underline;
+
+.contact-item:hover {
+    background: rgba(255,82,3,0.08);
+    color: var(--primary);
+    transform: translateX(5px);
+}
+
+.contact-item i {
+    font-size: 1rem;
+    min-width: 20px;
+    color: var(--primary);
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.contact-item.whatsapp i {
+    color: #25D366;
+}
+
+.contact-item.whatsapp:hover {
+    background: rgba(37, 211, 102, 0.1);
+    color: #25D366;
+}
+
+.contact-item.phone i {
+    color: var(--primary);
+}
+
+.contact-item.phone:hover {
+    background: rgba(255,82,3,0.08);
+    color: var(--primary);
+}
+
+.contact-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(255,82,3,0.2), transparent);
+    margin: 15px 0;
+}
+
+.contact-address {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #f8f9fa;
+    color: var(--gray);
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.contact-address i {
+    font-size: 1rem;
+    min-width: 20px;
+    color: var(--primary);
+    text-align: center;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.contact-address span {
+    line-height: 1.5;
 }
 
 .form-wrapper {
@@ -114,42 +191,30 @@
     color: white;
 }
 
-.whatsapp-card {
-    transition: var(--transition);
-}
-.whatsapp-card:hover {
-    transform: scale(1.02);
-}
-
 .horario-card {
     transition: all 0.3s ease;
     border: none;
     position: relative;
     z-index: 1;
 }
-
 .horario-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(0,0,0,0.1);
 }
-
 .horario-card .d-flex {
     transition: all 0.2s ease;
     padding: 12px 0;
 }
-
 .horario-card .d-flex:hover {
     background-color: rgba(255, 82, 3, 0.05);
     border-radius: 8px;
     padding-left: 10px;
     padding-right: 10px;
 }
-
 .horario-card i {
     color: #ff5203;
     font-size: 1.2rem;
 }
-
 .horario-card .fw-bold {
     color: #2c3e4e;
     font-weight: 600;
@@ -162,7 +227,6 @@
     display: inline-block;
     padding-bottom: 15px;
 }
-
 .horario-section h2::after {
     content: '';
     position: absolute;
@@ -174,7 +238,6 @@
     background: linear-gradient(90deg, #ff5203, #ff8533);
     border-radius: 3px;
 }
-
 .horario-section h4 {
     color: #2c3e4e;
     font-weight: 600;
@@ -192,18 +255,28 @@
         padding: 8px 18px;
         font-size: 14px;
     }
+    .contact-item {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+    }
+    .contact-address {
+        font-size: 0.8rem;
+        padding: 8px 10px;
+    }
+    .info-card h4 {
+        font-size: 1rem;
+    }
 }
+
 .secondary-logo {
     height: 50px;
     width: auto;
     transition: var(--transition);
 }
-
 .secondary-logo-link {
     display: inline-block;
     transition: var(--transition);
 }
-
 .secondary-logo-link:hover {
     transform: scale(1.05);
 }
@@ -214,73 +287,45 @@
         width: 100%;
         margin-top: 15px;
     }
-    
     .secondary-logo {
         margin-left: 0 !important;
         margin-top: 15px;
         height: 45px;
     }
-    
     .navbar-collapse .d-flex .btn {
         width: 100%;
         text-align: center;
     }
 }
-@media (min-width: 1200px) {
-    .contact-info-cards .row .col-lg-4 {
-        width: 25%;
-    }
-}
 
-.info-card {
-    height: 100%;
-    transition: all 0.3s ease;
-}
-
-@media (min-width: 768px) and (max-width: 1199px) {
-    .contact-info-cards .row .col-md-6 {
-        width: 50%; 
-    }
-}
-
-
-@media (max-width: 767px) {
-    .contact-info-cards .row [class*="col-"] {
-        width: 100%; 
-    }
-}
 .logo-img {
     max-height: 90px;
     transition: var(--transition);
 }
-
 .secondary-logo {
     height: 70px;
     width: auto;
     transition: var(--transition);
 }
-
 .secondary-logo:hover {
     transform: scale(1.05);
 }
-
 .navbar-nav {
     align-items: center;
 }
+
 .btn-group .btn-outline-primary {
     border-color: #ff5203;
     color: #ff5203;
     font-weight: 500;
     transition: all 0.3s ease;
 }
-
 .btn-group .btn-outline-primary:hover,
 .btn-group .btn-outline-primary.active-location {
     background-color: #ff5203;
     border-color: #ff5203;
     color: white;
 }
-
 .btn-maps {
     display: inline-block;
     margin-top: 12px;
@@ -290,22 +335,181 @@
     font-weight: 500;
     transition: all 0.3s ease;
 }
-
 .btn-maps:hover {
     color: #e04600;
     text-decoration: underline;
 }
-
 .custom-marker {
     background: transparent;
     border: none;
 }
-
 #map {
     transition: all 0.3s ease;
 }
-
 .location-address {
     font-size: 0.85rem;
     transition: all 0.3s ease;
+}
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.hero-buttons .btn {
+    font-size: 0.95rem;
+    padding: 12px 28px;
+}
+
+.hero-buttons .btn-outline-custom {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: 600;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero-buttons .btn-outline-custom:hover {
+    background: white;
+    color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255,255,255,0.3);
+}
+
+@media (max-width: 768px) {
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+        font-size: 0.85rem;
+        padding: 10px 20px;
+    }
+    
+    .hero-buttons .btn-outline-custom {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-buttons .btn {
+        font-size: 0.8rem;
+        padding: 8px 16px;
+    }
+}
+
+.world-cup-banner {
+    background: linear-gradient(135deg, #1a3a2e 0%, #2d5a4a 40%, #1a3a2e 100%);
+    padding: 15px 0;
+    overflow: hidden;
+    position: relative;
+    border-top: 3px solid #ffd700;
+    border-bottom: 3px solid #ffd700;
+}
+
+.world-cup-banner::before {
+    content: '🏟️ ⚽ 🏆 ⚽ 🏟️ ⚽ 🏆 ⚽ 🏟️';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 2rem;
+    opacity: 0.05;
+    animation: scrollEmojis 20s linear infinite;
+    letter-spacing: 50px;
+    white-space: nowrap;
+}
+
+@keyframes scrollEmojis {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.banner-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+}
+
+
+.stadium-effect {
+    display: flex;
+    gap: 8px;
+}
+
+.light {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ffd700;
+    animation: blinkLight 1.5s ease-in-out infinite;
+}
+
+.light:nth-child(2) { animation-delay: 0.3s; }
+.light:nth-child(3) { animation-delay: 0.6s; }
+.light:nth-child(4) { animation-delay: 0.9s; }
+.light:nth-child(5) { animation-delay: 1.2s; }
+
+@keyframes blinkLight {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.2;
+        transform: scale(0.5);
+    }
+}
+.subtitle-ball-effect {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--dark);
+    text-align: center;
+    position: relative;
+}
+
+.ball-word {
+    display: inline-block;
+    font-size: 2rem;
+    animation: ballWordBounce 2s ease-in-out infinite;
+}
+
+.ball-word:last-child {
+    animation-delay: 0.5s;
+}
+
+@keyframes ballWordBounce {
+    0%, 100% {
+        transform: translateY(0) scale(1) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-15px) scale(1.2) rotate(-10deg);
+    }
+    50% {
+        transform: translateY(0) scale(1) rotate(0deg);
+    }
+    75% {
+        transform: translateY(-10px) scale(1.1) rotate(10deg);
+    }
 }
