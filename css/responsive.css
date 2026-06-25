@@ -1,12 +1,3 @@
-/* ========================================
-   RESPONSIVE UNIFICADO - Tuberías y Conexiones Oil & Gas
-   ======================================== */
-
-/* ========================================
-   BASE - Ajustes generales para todos los tamaños
-   ======================================== */
-
-/* Mejora de legibilidad en móviles */
 * {
     -webkit-tap-highlight-color: transparent;
 }
@@ -17,7 +8,6 @@ html {
     text-size-adjust: 100%;
 }
 
-/* Contenedores más flexibles */
 .container {
     padding-left: 20px;
     padding-right: 20px;
@@ -31,9 +21,7 @@ html {
     }
 }
 
-/* ========================================
-   TOP BAR - Barra superior
-   ======================================== */
+
 
 @media (max-width: 991px) {
     .top-bar {
@@ -84,9 +72,6 @@ html {
     }
 }
 
-/* ========================================
-   NAVBAR - Menú de navegación
-   ======================================== */
 
 @media (max-width: 1199px) {
     .logo-img {
@@ -181,8 +166,7 @@ html {
         float: right;
         margin-top: 8px;
     }
-    
-    /* Botón COTIZAR y logo secundario */
+
     .navbar-collapse .d-flex {
         flex-direction: column;
         align-items: center;
@@ -232,7 +216,6 @@ html {
     }
 }
 
-/* Navbar cuando hace scroll (sticky) */
 .navbar-main.scrolled {
     padding: 6px 0;
 }
@@ -247,9 +230,6 @@ html {
     }
 }
 
-/* ========================================
-   HERO SLIDER - Slider principal
-   ======================================== */
 
 @media (max-width: 1199px) {
     .swiper-slide {
@@ -334,7 +314,6 @@ html {
         margin-right: 0 !important;
     }
     
-    /* Navegación del slider más pequeña */
     .swiper-button-next,
     .swiper-button-prev {
         width: 30px;
@@ -378,7 +357,6 @@ html {
     }
 }
 
-/* Orientación horizontal en móvil */
 @media (max-height: 500px) and (orientation: landscape) {
     .swiper-slide {
         height: 85vh;
@@ -400,9 +378,7 @@ html {
     }
 }
 
-/* ========================================
-   SECCIÓN "LA EMPRESA" - Sobre nosotros
-   ======================================== */
+
 
 @media (max-width: 991px) {
     .py-5 {
@@ -472,9 +448,6 @@ html {
     }
 }
 
-/* ========================================
-   SERVICIOS - Tarjetas de servicios
-   ======================================== */
 
 @media (max-width: 991px) {
     .service-img {
@@ -531,9 +504,6 @@ html {
     }
 }
 
-/* ========================================
-   GALERÍA
-   ======================================== */
 
 @media (max-width: 991px) {
     .gallery-section {
@@ -584,9 +554,7 @@ html {
     }
 }
 
-/* ========================================
-   CLIENTES - Logos
-   ======================================== */
+
 
 @media (max-width: 991px) {
     .client-logos {
@@ -618,10 +586,6 @@ html {
     }
 }
 
-/* ========================================
-   VIDEO SECTION
-   ======================================== */
-
 @media (max-width: 767px) {
     .video-section .py-5 {
         padding-top: 40px !important;
@@ -652,9 +616,6 @@ html {
     }
 }
 
-/* ========================================
-   WHATSAPP FLOAT - Botón flotante
-   ======================================== */
 
 @media (max-width: 767px) {
     .whatsapp-float {
@@ -676,9 +637,6 @@ html {
     }
 }
 
-/* ========================================
-   FOOTER
-   ======================================== */
 
 @media (max-width: 991px) {
     footer {
