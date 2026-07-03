@@ -102,9 +102,18 @@ const clients = [
     "images/clientes/c4.jpg", "images/clientes/c7.jpg", "images/clientes/c8.jpg"
 ];
 
+// ===== CONFIGURACIÓN MEJORADA DE AOS =====
+AOS.init({
+    duration: 1000,
+    once: false,
+    mirror: true,
+    offset: 120,
+    delay: 50,
+    easing: 'ease-in-out',
+    anchorPlacement: 'top-bottom'
+});
 
-AOS.init({ duration: 800, once: true });
-
+// ===== RENDER HERO =====
 function renderHero() {
     const swiperWrapper = document.getElementById('dynamicSlides');
     if (!swiperWrapper) return;
@@ -135,11 +144,12 @@ function renderHero() {
     });
 }
 
+// ===== RENDER SERVICIOS CON ANIMACIÓN ESCALONADA =====
 function renderServices() {
     const container = document.getElementById('servicesContainer');
     if(container) {
-        container.innerHTML = services.map(s => `
-            <div class="col-md-4" data-aos="zoom-in-up">
+        container.innerHTML = services.map((s, index) => `
+            <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="${index * 150}">
                 <div class="service-card">
                     <div class="service-img"><img src="${s.img}" alt="${s.title}"></div>
                     <div class="service-body">
@@ -153,54 +163,19 @@ function renderServices() {
     }
 }
 
-function renderGallery(filter = 'all') {
-    const grid = document.getElementById('galleryGrid');
-    if (!grid) return;
-    
-    let filtered = galleryImages;
-    if (filter !== 'all') filtered = galleryImages.filter(img => img.category === filter);
-    
-    grid.innerHTML = filtered.map(item => `
-        <div class="col-md-4 col-sm-6 gallery-item" data-category="${item.category}">
-            <img src="${item.img}" alt="${item.title}">
-            <div class="gallery-overlay" onclick="openImageModal('${item.img}')">
-                <i class="fas fa-search-plus"></i>
-            </div>
-        </div>
-    `).join('');
-}
-
+// ===== RENDER CLIENTES =====
 function renderClients() {
     const row = document.getElementById('clientsRow');
     if(row) {
         row.innerHTML = clients.map(c => `
-            <div class="col-md-2 col-4 client-item">
+            <div class="col-md-2 col-4 client-item" data-aos="flip-up" data-aos-delay="100">
                 <img src="${c}" alt="cliente" class="img-fluid">
             </div>
         `).join('');
     }
 }
 
-window.openImageModal = (src) => {
-    const modalHtml = `
-        <div class="modal fade" id="imageModal" tabindex="-1">
-            <div class="modal-dialog modal-dialog-centered modal-lg">
-                <div class="modal-content bg-transparent border-0">
-                    <div class="modal-body text-center">
-                        <img src="${src}" class="img-fluid rounded" style="max-height: 80vh;">
-                        <button type="button" class="btn btn-light mt-3" data-bs-dismiss="modal">Cerrar</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    `;
-    if(document.getElementById('imageModal')) document.getElementById('imageModal').remove();
-    document.body.insertAdjacentHTML('beforeend', modalHtml);
-    const modal = new bootstrap.Modal(document.getElementById('imageModal'));
-    modal.show();
-    document.getElementById('imageModal').addEventListener('hidden.bs.modal', function(){ this.remove(); });
-};
-
+// ===== FUNCIONES GLOBALES =====
 window.verPDF = (pdfUrl, productName) => {
     if (pdfUrl) {
         window.open(pdfUrl, '_blank');
@@ -209,29 +184,52 @@ window.verPDF = (pdfUrl, productName) => {
     }
 };
 
-function initFilters() {
-    const btns = document.querySelectorAll('.filter-btn');
-    btns.forEach(btn => {
-        btn.addEventListener('click', function() {
-            btns.forEach(b => b.classList.remove('active'));
-            this.classList.add('active');
-            const filter = this.getAttribute('data-filter');
-            renderGallery(filter);
-        });
-    });
-}
+// ===== EFECTO PARALLAX EN EL HERO =====
+window.addEventListener('scroll', function() {
+    const hero = document.querySelector('.hero-slider');
+    if (hero) {
+        const scrolled = window.pageYOffset;
+        hero.style.transform = `translateY(${scrolled * 0.15}px)`;
+        hero.style.opacity = 1 - (scrolled / 800);
+    }
+});
 
+// ===== NAVBAR SCROLL =====
 window.addEventListener('scroll', function() {
     const nav = document.getElementById('mainNav');
     if (window.scrollY > 100) nav.classList.add('scrolled');
     else nav.classList.remove('scrolled');
 });
 
+// ===== OCULTAR LOADER =====
+window.addEventListener('load', function() {
+    const loader = document.getElementById('pageLoader');
+    if (loader) {
+        loader.style.opacity = '0';
+        setTimeout(() => loader.style.display = 'none', 800);
+    }
+});
+
+// ===== MICROINTERACCIONES =====
 document.addEventListener('DOMContentLoaded', function() {
+    // Renderizar todo
     renderHero();
     renderServices();
-    renderGallery('all');
     renderClients();
-    initFilters();
-    console.log("Sitio actualizado con sistema dinámico y animaciones modernas");
+    
+    // Efecto de seguimiento del mouse en hero (sutil)
+    const heroSlider = document.querySelector('.hero-slider');
+    if (heroSlider) {
+        heroSlider.addEventListener('mousemove', function(e) {
+            const x = (e.clientX / window.innerWidth - 0.5) * 5;
+            const y = (e.clientY / window.innerHeight - 0.5) * 5;
+            this.style.transform = `perspective(1000px) rotateY(${x}deg) rotateX(${-y}deg)`;
+        });
+        
+        heroSlider.addEventListener('mouseleave', function() {
+            this.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
+        });
+    }
+    
+    console.log("🚀 Sitio actualizado con animaciones avanzadas y microinteracciones");
 });
