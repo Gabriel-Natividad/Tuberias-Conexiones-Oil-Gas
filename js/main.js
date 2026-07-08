@@ -92,9 +92,24 @@ const heroSlides = [
 ];
 
 const services = [
-    { img: "images/gas/oilgas.jpeg", title: "FLUIDOS, GAS Y VAPOR", text: "Especialistas en alta presión.", pdf: "pdf/docs/catalago.pdf" },
-    { img: "images/gas/1.jpeg", title: "FABRICACIONES", text: "Suministros según normas vigentes.", pdf: "pdf/docs/catalogo_fabricacion.pdf" },
-    { img: "images/productos/9.jpeg", title: "PRODUCTOS", text: "Entregas extremadamente verificadas.", pdf: "pdf/docs/catalogo_producto.pdf" }
+    { 
+        img: "images/gas/oilgas.jpeg", 
+        title: "FLUIDOS, GAS Y VAPOR", 
+        text: "Especialistas en alta presión.", 
+        pdf: "pdf/docs/catalago.pdf" 
+    },
+    { 
+        img: "images/gas/1.jpeg", 
+        title: "FABRICACIONES", 
+        text: "Suministros según normas vigentes.", 
+        url: "fibra-vidrio.html" 
+    },
+    { 
+        img: "images/productos/9.jpeg", 
+        title: "PRODUCTOS", 
+        text: "Entregas extremadamente verificadas.", 
+        pdf: "pdf/docs/catalogo_producto.pdf" 
+    }
 ];
 
 const clients = [
@@ -102,7 +117,6 @@ const clients = [
     "images/clientes/c4.jpg", "images/clientes/c7.jpg", "images/clientes/c8.jpg"
 ];
 
-// ===== CONFIGURACIÓN MEJORADA DE AOS =====
 AOS.init({
     duration: 1000,
     once: false,
@@ -113,7 +127,6 @@ AOS.init({
     anchorPlacement: 'top-bottom'
 });
 
-// ===== RENDER HERO =====
 function renderHero() {
     const swiperWrapper = document.getElementById('dynamicSlides');
     if (!swiperWrapper) return;
@@ -144,26 +157,36 @@ function renderHero() {
     });
 }
 
-// ===== RENDER SERVICIOS CON ANIMACIÓN ESCALONADA =====
 function renderServices() {
     const container = document.getElementById('servicesContainer');
     if(container) {
-        container.innerHTML = services.map((s, index) => `
-            <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="${index * 150}">
-                <div class="service-card">
-                    <div class="service-img"><img src="${s.img}" alt="${s.title}"></div>
-                    <div class="service-body">
-                        <h4>${s.title}</h4>
-                        <p>${s.text}</p>
-                        <a href="javascript:void(0);" onclick="verPDF('${s.pdf}', '${s.title}')" class="btn btn-primary-custom btn-sm">Ver más</a>
+        container.innerHTML = services.map((s, index) => {
+            let linkHref = 'javascript:void(0);';
+            let linkOnClick = '';
+            let linkText = 'Ver más';
+            
+            if (s.url) {
+                linkHref = s.url;
+            } else if (s.pdf) {
+                linkOnClick = `onclick="verPDF('${s.pdf}', '${s.title}')"`;
+            }
+            
+            return `
+                <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="${index * 150}">
+                    <div class="service-card">
+                        <div class="service-img"><img src="${s.img}" alt="${s.title}"></div>
+                        <div class="service-body">
+                            <h4>${s.title}</h4>
+                            <p>${s.text}</p>
+                            <a href="${linkHref}" ${linkOnClick} class="btn btn-primary-custom btn-sm">${linkText}</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-        `).join('');
+            `;
+        }).join('');
     }
 }
 
-// ===== RENDER CLIENTES =====
 function renderClients() {
     const row = document.getElementById('clientsRow');
     if(row) {
@@ -175,7 +198,6 @@ function renderClients() {
     }
 }
 
-// ===== FUNCIONES GLOBALES =====
 window.verPDF = (pdfUrl, productName) => {
     if (pdfUrl) {
         window.open(pdfUrl, '_blank');
@@ -184,7 +206,6 @@ window.verPDF = (pdfUrl, productName) => {
     }
 };
 
-// ===== EFECTO PARALLAX EN EL HERO =====
 window.addEventListener('scroll', function() {
     const hero = document.querySelector('.hero-slider');
     if (hero) {
@@ -194,14 +215,12 @@ window.addEventListener('scroll', function() {
     }
 });
 
-// ===== NAVBAR SCROLL =====
 window.addEventListener('scroll', function() {
     const nav = document.getElementById('mainNav');
     if (window.scrollY > 100) nav.classList.add('scrolled');
     else nav.classList.remove('scrolled');
 });
 
-// ===== OCULTAR LOADER =====
 window.addEventListener('load', function() {
     const loader = document.getElementById('pageLoader');
     if (loader) {
@@ -210,14 +229,11 @@ window.addEventListener('load', function() {
     }
 });
 
-// ===== MICROINTERACCIONES =====
 document.addEventListener('DOMContentLoaded', function() {
-    // Renderizar todo
     renderHero();
     renderServices();
     renderClients();
     
-    // Efecto de seguimiento del mouse en hero (sutil)
     const heroSlider = document.querySelector('.hero-slider');
     if (heroSlider) {
         heroSlider.addEventListener('mousemove', function(e) {

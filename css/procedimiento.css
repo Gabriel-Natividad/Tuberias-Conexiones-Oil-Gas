@@ -1,0 +1,265 @@
+/* ========================================
+   PROCEDIMIENTO - Estilos
+   ======================================== */
+
+.procedimiento-header {
+    background: linear-gradient(135deg, #1a2a4a 0%, #2a3a6a 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+.procedimiento-header h1 {
+    color: white;
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+.procedimiento-header .lead {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Breadcrumbs */
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.breadcrumb-item a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.breadcrumb-item a:hover {
+    color: #ff5203;
+}
+
+.breadcrumb-item.active {
+    color: white;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255,255,255,0.6);
+    content: "›";
+}
+
+/* ===== BADGES DE CERTIFICACIONES ===== */
+.badge-procedimiento {
+    display: inline-block;
+    background: rgba(255,82,3,0.1);
+    color: var(--primary);
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid rgba(255,82,3,0.15);
+}
+
+/* ===== ESTADÍSTICAS ===== */
+.intro-stats {
+    padding: 10px;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--gray);
+    font-weight: 500;
+}
+
+/* ===== TARJETAS DE PROCEDIMIENTOS ===== */
+.procedimientos-grid {
+    background: var(--light-gray);
+}
+
+.procedimiento-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 25px;
+    transition: var(--transition);
+    height: 100%;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.procedimiento-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255,82,3,0.1);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.card-icon i {
+    font-size: 28px;
+    color: var(--primary);
+}
+
+.procedimiento-card h4 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    color: var(--dark);
+}
+
+.procedimiento-card p {
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+.procedimiento-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.procedimiento-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    font-size: 0.85rem;
+    color: var(--gray);
+}
+
+.procedimiento-list li i {
+    color: #28a745;
+    font-size: 0.8rem;
+}
+
+/* ===== TARJETAS DE DOCUMENTOS ===== */
+.documentos-section {
+    background: white;
+}
+
+.documento-card {
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 16px;
+    background: var(--light-gray);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.documento-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary);
+}
+
+.documento-card i {
+    font-size: 48px;
+    color: #dc3545;
+    margin-bottom: 15px;
+}
+
+.documento-card h5 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.documento-card p {
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .procedimiento-header {
+        padding: 50px 0;
+    }
+    
+    .procedimiento-header h1 {
+        font-size: 2rem;
+    }
+    
+    .procedimiento-header .lead {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.8rem;
+    }
+    
+    .procedimiento-card {
+        padding: 25px 20px;
+    }
+    
+    .badge-procedimiento {
+        font-size: 0.75rem;
+        padding: 4px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .procedimiento-header h1 {
+        font-size: 1.6rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.75rem;
+    }
+    
+    .documento-card {
+        padding: 20px 15px;
+    }
+    
+    .documento-card i {
+        font-size: 36px;
+    }
+}
+
+/* ===== ANIMACIÓN DE CONTADORES ===== */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-number.animated {
+    animation: countUp 0.8s ease forwards;
+}

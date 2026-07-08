@@ -28,31 +28,13 @@
         </div>
     </div>
 </div>
-<div class="banner-content">
-    <div class="stadium-effect">
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-    </div>
-    <div class="banner-text">
-        <span class="flag-icon">🇲🇽</span>
-        <span id="worldCupMessage">¡Vive la emoción del Mundial!</span>
-        <span class="flag-icon">🇲🇽</span>
-    </div>
-    <div class="stadium-effect">
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-        <span class="light"></span>
-    </div>
-</div>
+
+
+
 <h2 class="subtitle-ball-effect">
-    <span class="ball-word">⚽</span>
+    <span class="ball-word">🇲🇽</span>
     Tuberias Y Conexiones Oil & Gas
-    <span class="ball-word">⚽</span>
+    <span class="ball-word">🇲🇽</span>
 </h2>
 
 <nav class="navbar navbar-expand-lg navbar-main" id="mainNav">
@@ -73,7 +55,7 @@
                         <li><a class="dropdown-item" href="nosotros.html">Quiénes Somos</a></li>
                         <li><a class="dropdown-item" href="aviso.html">Aviso de Privacidad</a></li>
                         <li><a class="dropdown-item" href="clientes.html">Clientes</a></li>
-                        <li><a class="dropdown-item" href="normativas.html">Normativas</a></li>
+                        <li><a class="dropdown-item active" href="normativas.html">Normativas</a></li>
                     </ul>
                 </li>
                 
@@ -88,6 +70,7 @@
                 
                 <li class="nav-item"><a class="nav-link" href="productos.html">PRODUCTOS</a></li>
                 <li class="nav-item"><a class="nav-link" href="contacto.html">CONTACTO</a></li>
+                <li class="nav-item"><a class="nav-link" href="procedimiento.html">PROCEDIMIENTO</a></li>
                 <li class="nav-item"><a class="nav-link" href="oferta-laboral.html">TRABAJA CON NOSOTROS</a></li>
             </ul>
             <div class="d-flex align-items-center">
@@ -104,6 +87,7 @@
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb justify-content-center">
                 <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item"><a href="nosotros.html">Nosotros</a></li>
                 <li class="breadcrumb-item active">Normativas</li>
             </ol>
         </nav>
@@ -113,11 +97,20 @@
 <section class="py-5">
     <div class="container">
         <div class="row justify-content-center">
-            <div class="col-lg-8">
+            <div class="col-lg-10">
                 <div class="section-title text-start">
                     <span class="subtitle">Estándares de Calidad</span>
                     <h2>Nos regimos por las normas más exigentes</h2>
                 </div>
+
+                <div class="filtro-normativas mb-4" data-aos="fade-up">
+                    <button class="btn-filtro active" data-filter="all">Todos</button>
+                    <button class="btn-filtro" data-filter="calidad">Calidad</button>
+                    <button class="btn-filtro" data-filter="soldadura">Soldadura</button>
+                    <button class="btn-filtro" data-filter="seguridad">Seguridad</button>
+                    <button class="btn-filtro" data-filter="tuberia">Tubería</button>
+                </div>
+
                 <div id="normativasList"></div>
             </div>
         </div>
@@ -142,6 +135,8 @@
                     <li><a href="nosotros.html">Nosotros</a></li>
                     <li><a href="productos.html">Productos</a></li>
                     <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="procedimiento.html">Procedimientos</a></li>
+                    <li><a href="oferta-laboral.html">Trabaja con nosotros</a></li>
                 </ul>
             </div>
             <div class="col-lg-3 mb-4">
@@ -154,7 +149,7 @@
             <div class="col-lg-3 mb-4">
                 <h5>Horario</h5>
                 <p>Lunes - Viernes: 8:00 AM - 5:30 PM</p>
-                <P>Sabado : 8:00 AM - 2:00 PM</P>
+                <p>Sábado : 8:00 AM - 2:00 PM</p>
                 <p>Domingos : Cerrado</p>
             </div>
         </div>
@@ -164,42 +159,144 @@
         </div>
     </div>
 </footer>
+
 <a href="https://api.whatsapp.com/send?phone=5219932325906" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="js/main.js"></script>
+
 <script>
-    AOS.init();
-    
+    AOS.init({ duration: 800, once: true });
+
     const normativasData = [
-        { titulo: "ASME B31.3", descripcion: "Código para tuberías de proceso industrial. Cumplimos con los estándares de diseño y fabricación." },
-        { titulo: "ASTM A106 / A53", descripcion: "Especificaciones para tubería de acero al carbono para alta temperatura y presión." },
-        { titulo: "NOM-018-STPS", descripcion: "Norma mexicana de seguridad para procesos industriales." },
-        { titulo: "API 5L", descripcion: "Especificación para tubería utilizada en sistemas de transporte en la industria del petróleo y gas." },
-        { titulo: "NOM-006-ASEA", descripcion: "Regulación ambiental para el sector hidrocarburos." }
-    ];
-    
-    function renderNormativas() {
-        const container = document.getElementById('normativasList');
-        if(container) {
-            container.innerHTML = normativasData.map(n => `
-                <div class="normativa-item" data-aos="fade-right">
-                    <h4><i class="fas fa-certificate text-primary me-2"></i> ${n.titulo}</h4>
-                    <p class="mb-0">${n.descripcion}</p>
-                </div>
-            `).join('');
+        {
+            titulo: "ISO 9001:2015",
+            descripcion: "Sistema de Gestión de Calidad. Certificamos nuestros procesos para garantizar la excelencia en cada producto y servicio.",
+            categoria: "calidad",
+            icono: "fa-certificate"
+        },
+        {
+            titulo: "ASME B31.3",
+            descripcion: "Código para tuberías de proceso industrial. Cumplimos con los estándares de diseño, fabricación e instalación.",
+            categoria: "tuberia",
+            icono: "fa-industry"
+        },
+        {
+            titulo: "ASME B16.34",
+            descripcion: "Válvulas de compuerta, globo y check. Fabricación bajo estándares de alta presión y temperatura.",
+            categoria: "calidad",
+            icono: "fa-cogs"
+        },
+        {
+            titulo: "ASTM A106 / A53",
+            descripcion: "Especificaciones para tubería de acero al carbono para alta temperatura y presión.",
+            categoria: "tuberia",
+            icono: "fa-pipe"
+        },
+        
+        {
+            titulo: "AWS D1.1",
+            descripcion: "Código de soldadura estructural. Aplicamos estándares de soldadura para estructuras metálicas industriales y de alta resistencia.",
+            categoria: "soldadura",
+            icono: "fa-wrench"
+        },
+        {
+            titulo: "AWS A5.1 / A5.20",
+            descripcion: "Especificaciones para electrodos y alambres de soldadura. Utilizamos materiales certificados para procesos SMAW y FCAW.",
+            categoria: "soldadura",
+            icono: "fa-fire"
+        },
+        {
+            titulo: "ASNT SNT-TC-1A",
+            descripcion: "Pruebas no destructivas (NDT). Personal certificado en inspección por líquidos penetrantes, partículas magnéticas y ultrasonido.",
+            categoria: "soldadura",
+            icono: "fa-microscope"
+        },
+        {
+            titulo: "ASNT NDT",
+            descripcion: "Certificación en métodos de ensayo no destructivo (Ultrasonido, Radiografía, Líquidos penetrantes, Partículas magnéticas).",
+            categoria: "soldadura",
+            icono: "fa-search-plus"
+        },
+        
+        {
+            titulo: "NOM-018-STPS",
+            descripcion: "Norma mexicana de seguridad para procesos industriales. Protegemos a nuestro equipo con los más altos estándares.",
+            categoria: "seguridad",
+            icono: "fa-hard-hat"
+        },
+        {
+            titulo: "NOM-006-ASEA",
+            descripcion: "Regulación ambiental para el sector hidrocarburos. Cumplimos con las disposiciones en materia de seguridad y medio ambiente.",
+            categoria: "seguridad",
+            icono: "fa-leaf"
+        },
+        {
+            titulo: "API 5L",
+            descripcion: "Especificación para tubería utilizada en sistemas de transporte en la industria del petróleo y gas.",
+            categoria: "tuberia",
+            icono: "fa-oil-can"
+        },
+        {
+            titulo: "API 6A / 6D",
+            descripcion: "Especificaciones para equipos y válvulas utilizados en la industria del petróleo y gas.",
+            categoria: "calidad",
+            icono: "fa-valve"
+        },
+        {
+            titulo: "NACE MR0175 / ISO 15156",
+            descripcion: "Materiales para ambientes con sulfuro de hidrógeno (H2S) en la industria del petróleo y gas.",
+            categoria: "calidad",
+            icono: "fa-flask"
         }
+    ];
+
+    function renderNormativas(filter = 'all') {
+        const container = document.getElementById('normativasList');
+        if (!container) return;
+
+        let filtered = normativasData;
+        if (filter !== 'all') {
+            filtered = normativasData.filter(n => n.categoria === filter);
+        }
+
+        container.innerHTML = filtered.map((n, index) => `
+            <div class="normativa-item" data-aos="fade-right" data-aos-delay="${(index % 5) * 50}" data-categoria="${n.categoria}">
+                <div class="normativa-header">
+                    <div class="normativa-icon">
+                        <i class="fas ${n.icono}"></i>
+                    </div>
+                    <h4>${n.titulo}</h4>
+                    <span class="normativa-badge">${n.categoria}</span>
+                </div>
+                <p class="mb-0">${n.descripcion}</p>
+            </div>
+        `).join('');
     }
-    
-    document.addEventListener('DOMContentLoaded', renderNormativas);
-    
-    
+
+    function initFilters() {
+        const btns = document.querySelectorAll('.btn-filtro');
+        btns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                btns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const filter = this.getAttribute('data-filter');
+                renderNormativas(filter);
+            });
+        });
+    }
+
     window.addEventListener('scroll', function() {
         const nav = document.getElementById('mainNav');
         if (window.scrollY > 100) nav.classList.add('scrolled');
         else nav.classList.remove('scrolled');
     });
+    document.addEventListener('DOMContentLoaded', function() {
+        renderNormativas('all');
+        initFilters();
+    });
 </script>
+
 </body>
 </html>

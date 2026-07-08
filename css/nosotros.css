@@ -368,3 +368,145 @@
         transform: translateY(-10px) scale(1.1) rotate(10deg);
     }
 }
+.filtro-normativas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.btn-filtro {
+    background: transparent;
+    border: 1px solid #e0e0e0;
+    padding: 8px 22px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--gray);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-filtro:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.btn-filtro.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.normativa-item {
+    background: white;
+    border-radius: 16px;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    border-left: 4px solid var(--primary);
+    border: 1px solid rgba(0,0,0,0.05);
+    border-left: 4px solid var(--primary);
+}
+
+.normativa-item:hover {
+    transform: translateX(8px);
+    box-shadow: var(--shadow-md);
+}
+
+.normativa-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.normativa-icon {
+    width: 45px;
+    height: 45px;
+    background: rgba(255,82,3,0.1);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.normativa-icon i {
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.normativa-item h4 {
+    font-size: 1.1rem;
+    margin: 0;
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.normativa-badge {
+    background: rgba(255,82,3,0.1);
+    color: var(--primary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 3px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+}
+
+.normativa-item p {
+    color: var(--gray);
+    font-size: 0.9rem;
+    padding-left: 60px;
+}
+
+/* Colores por categoría */
+.normativa-item[data-categoria="calidad"] {
+    border-left-color: #28a745;
+}
+
+.normativa-item[data-categoria="soldadura"] {
+    border-left-color: #dc3545;
+}
+
+.normativa-item[data-categoria="seguridad"] {
+    border-left-color: #ffc107;
+}
+
+.normativa-item[data-categoria="tuberia"] {
+    border-left-color: #17a2b8;
+}
+
+@media (max-width: 768px) {
+    .btn-filtro {
+        font-size: 0.75rem;
+        padding: 6px 16px;
+    }
+    
+    .normativa-item {
+        padding: 20px;
+    }
+    
+    .normativa-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .normativa-item p {
+        padding-left: 0;
+    }
+    
+    .normativa-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .normativa-icon i {
+        font-size: 18px;
+    }
+}
