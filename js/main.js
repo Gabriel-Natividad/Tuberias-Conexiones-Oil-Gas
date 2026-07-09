@@ -100,7 +100,7 @@ const services = [
     },
     { 
         img: "images/gas/1.jpeg", 
-        title: "FABRICACIONES", 
+        title: "FABRICACIONES ESPECIALES", 
         text: "Suministros según normas vigentes.", 
         url: "fibra-vidrio.html" 
     },

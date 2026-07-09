@@ -2,28 +2,52 @@
 const fibraImages = [
     {
         img: "images/fibra/1.png",
-        titulo: "Tubería de Fibra de Vidrio",
-        descripcion: ""
+        titulo: "Reducciones Concéntricas de Fibra de Vidrio",
+        descripcion:[
+            "Fabricadas en PRFV (Fibra de Vidrio Reforzada)",
+            "Alta resistencia química y mecánica",
+            "Ideales para sistemas de conducción industrial."
+        ]
     },
     {
         img: "images/fibra/2.png",
-        titulo: "Tanques de Almacenamiento",
-        descripcion: ""
+        titulo: "Bridas y Adaptadores de Fibra de Vidrio",
+        descripcion: [
+            "Fabricación bajo especificaciones del cliente",
+            "Excelente resistencia a la corrosión",
+            "Compatibles con sistemas FRP/GRP",
+            "Aplicaciones industriales y petroquímicas"
+        ]
     },
     {
         img: "images/fibra/3.png",
-        titulo: "Estructuras en FRP",
-        descripcion: ""
+        titulo: "Conexiones Especiales de Fibra de Vidrio",
+        descripcion: [
+            "Codos, tees y reducciones fabricadas en PRFV",
+            "Diseñadas para conducción de fluidos corrosivos",
+            "Alta resistencia a la presión",
+            "Fabricación a medida"
+        ]
     },
     {
         img: "images/fibra/4.png",
-        titulo: "Conexiones y Accesorios",
-        descripcion: ""
+        titulo: "Codos de Fibra de Vidrio para Tubería Industrial",
+        descripcion: [
+            "Codos de 45° y 90°",
+            "Fabricación en PRFV de alta resistencia",
+            "Excelente desempeño en ambientes corrosivos",
+            "Larga vida útil con bajo mantenimiento"
+        ]
     },
     {
         img: "images/fibra/5.png",
-        titulo: "Fabricación Especializada",
-        descripcion: ""
+        titulo: "Accesorios de Fibra de Vidrio para Sistemas Industriales",
+        descripcion: [
+            "Fabricación de piezas especiales en PRFV",
+            "Componentes para redes de proceso",
+            "Alta resistencia a agentes químicos",
+            "Soluciones personalizadas para la industria"
+        ]
     }
 ];
 
