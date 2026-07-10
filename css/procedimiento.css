@@ -1,6 +1,3 @@
-/* ========================================
-   PROCEDIMIENTO - Estilos
-   ======================================== */
 
 .procedimiento-header {
     background: linear-gradient(135deg, #1a2a4a 0%, #2a3a6a 100%);
@@ -20,7 +17,6 @@
     margin: 0 auto;
 }
 
-/* Breadcrumbs */
 .breadcrumb {
     background: transparent;
     padding: 0;
@@ -46,7 +42,6 @@
     content: "›";
 }
 
-/* ===== BADGES DE CERTIFICACIONES ===== */
 .badge-procedimiento {
     display: inline-block;
     background: rgba(255,82,3,0.1);
@@ -58,7 +53,6 @@
     border: 1px solid rgba(255,82,3,0.15);
 }
 
-/* ===== ESTADÍSTICAS ===== */
 .intro-stats {
     padding: 10px;
 }
@@ -92,7 +86,6 @@
     font-weight: 500;
 }
 
-/* ===== TARJETAS DE PROCEDIMIENTOS ===== */
 .procedimientos-grid {
     background: var(--light-gray);
 }
@@ -161,7 +154,6 @@
     font-size: 0.8rem;
 }
 
-/* ===== TARJETAS DE DOCUMENTOS ===== */
 .documentos-section {
     background: white;
 }
@@ -198,7 +190,6 @@
     margin-bottom: 15px;
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .procedimiento-header {
         padding: 50px 0;
@@ -248,7 +239,6 @@
     }
 }
 
-/* ===== ANIMACIÓN DE CONTADORES ===== */
 @keyframes countUp {
     from {
         opacity: 0;
@@ -263,9 +253,7 @@
 .stat-number.animated {
     animation: countUp 0.8s ease forwards;
 }
-/* ========================================
-   TÉCNICAS DE SOLDADURA
-   ======================================== */
+
 
 .tecnicas-soldadura {
     background: var(--light-gray);
@@ -394,7 +382,6 @@
     font-size: 1.1rem;
 }
 
-/* ===== TABLA RESUMEN ===== */
 .tabla-resumen {
     background: white;
 }
@@ -430,7 +417,6 @@
     padding: 4px 12px;
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .tecnica-card {
         padding: 20px;

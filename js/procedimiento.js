@@ -1,11 +1,8 @@
-// ========================================
-// PROCEDIMIENTO - JavaScript
-// ========================================
+
 
 document.addEventListener('DOMContentLoaded', function() {
     AOS.init({ duration: 800, once: true });
 
-    // ===== ANIMACIÓN DE CONTADORES =====
     function animateCounters() {
         const counters = document.querySelectorAll('.stat-number');
         
@@ -27,7 +24,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 setTimeout(updateCounter, stepTime);
             };
             
-            // Usar IntersectionObserver para activar solo cuando sea visible
             const observer = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
@@ -44,7 +40,6 @@ document.addEventListener('DOMContentLoaded', function() {
     animateCounters();
 });
 
-// ===== SCROLL PARA EL NAVBAR =====
 window.addEventListener('scroll', function() {
     const nav = document.getElementById('mainNav');
     if (nav) {
