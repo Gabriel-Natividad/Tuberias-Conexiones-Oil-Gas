@@ -1,3 +1,7 @@
+/* =====  T.S.U En Desarrollo De Software Multiplataforma.===== */
+/* =====  Gabriel Natividad De La Cruz Rodriguez.         ===== */
+/* =====  Universidad Tecnologica De Campeche.            ===== */
+
 :root {
     --primary: #ff5203;
     --primary-dark: #e04600;
@@ -34,7 +38,6 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--dark);
 }
 
-/* ===== BOTONES MEJORADOS ===== */
 .btn-primary-custom {
     background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
     color: white;
@@ -61,7 +64,6 @@ h1, h2, h3, h4, h5, h6 {
     transform: scale(0.95);
 }
 
-/* Efecto ripple en botones */
 .btn-primary-custom::after {
     content: '';
     position: absolute;
@@ -99,7 +101,6 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 8px 25px rgba(255,82,3,0.2);
 }
 
-/* ===== SECCIÓN DE TÍTULOS ===== */
 .section-title {
     text-align: center;
     margin-bottom: 60px;
@@ -135,7 +136,6 @@ h1, h2, h3, h4, h5, h6 {
     border-radius: 3px;
 }
 
-/* ===== TOP BAR ===== */
 .top-bar {
     background: var(--primary);
     color: white;
@@ -151,7 +151,6 @@ h1, h2, h3, h4, h5, h6 {
 
 .top-bar a:hover { opacity: 0.8; }
 
-/* ===== NAVBAR MEJORADO ===== */
 .navbar-main {
     background: white;
     padding: 15px 0;
@@ -185,7 +184,6 @@ h1, h2, h3, h4, h5, h6 {
     transform: scale(1.08) rotate(-3deg);
 }
 
-/* Links del navbar mejorados */
 .navbar-nav {
     align-items: center;
 }
@@ -220,7 +218,6 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
 }
 
-/* ===== HERO SLIDER ===== */
 .hero-slider {
     margin-top: 0;
     position: relative;
@@ -306,7 +303,6 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 4px 15px rgba(255,255,255,0.3);
 }
 
-/* ===== TARJETAS DE SERVICIOS MEJORADAS ===== */
 .service-card {
     background: white;
     border-radius: 20px;
@@ -323,7 +319,6 @@ h1, h2, h3, h4, h5, h6 {
     box-shadow: 0 20px 50px rgba(0,0,0,0.15);
 }
 
-/* Efecto de brillo al pasar el mouse */
 .service-card::before {
     content: '';
     position: absolute;
@@ -376,7 +371,6 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--gray);
 }
 
-/* ===== CLIENTES ===== */
 .client-logos {
     padding: 50px 0;
     background: white;
@@ -399,7 +393,6 @@ h1, h2, h3, h4, h5, h6 {
     width: auto;
 }
 
-/* ===== WHATSAPP FLOAT ===== */
 .whatsapp-float {
     position: fixed;
     bottom: 30px;
@@ -425,7 +418,6 @@ h1, h2, h3, h4, h5, h6 {
     color: white;
 }
 
-/* ===== FOOTER ===== */
 footer {
     background: var(--secondary);
     color: #b0c4de;
@@ -467,7 +459,6 @@ footer a:hover {
     transform: translateY(-5px) scale(1.1);
 }
 
-/* ===== BANNER Y EFECTOS DE MUNDIAL ===== */
 .world-cup-banner {
     background: linear-gradient(135deg, #1a3a2e 0%, #2d5a4a 40%, #1a3a2e 100%);
     padding: 15px 0;
@@ -572,7 +563,6 @@ footer a:hover {
     }
 }
 
-/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .hero-content h1 { font-size: 2.2rem; }
     .section-title h2 { font-size: 1.8rem; }
