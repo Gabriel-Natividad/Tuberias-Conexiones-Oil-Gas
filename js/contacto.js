@@ -88,11 +88,11 @@ function initMap() {
     
     currentMap = L.map('map').setView([officeLocation.lat, officeLocation.lng], 16);
     
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> & CartoDB',
-        subdomains: 'abcd',
+       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
         maxZoom: 19
     }).addTo(currentMap);
+
     
     const markerIcon = L.divIcon({
         html: `<i class="fas fa-map-marker-alt" style="font-size: 40px; color: #ff5203; text-shadow: 0 2px 5px rgba(0,0,0,0.2);"></i>`,
