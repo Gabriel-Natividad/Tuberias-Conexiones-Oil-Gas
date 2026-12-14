@@ -239,6 +239,11 @@ window.verPDF = (pdfUrl, productName) => {
 window.addEventListener('scroll', function() {
     const hero = document.querySelector('.hero-slider');
     if (hero) {
+        if (window.innerWidth <= 768) {
+            hero.style.transform = '';
+            hero.style.opacity = '';
+            return;
+        }
         const scrolled = window.pageYOffset;
         hero.style.transform = `translateY(${scrolled * 0.15}px)`;
         hero.style.opacity = 1 - (scrolled / 800);
@@ -267,6 +272,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const heroSlider = document.querySelector('.hero-slider');
     if (heroSlider) {
         heroSlider.addEventListener('mousemove', function(e) {
+            if (window.innerWidth <= 768) return;
             const x = (e.clientX / window.innerWidth - 0.5) * 5;
             const y = (e.clientY / window.innerHeight - 0.5) * 5;
             this.style.transform = `perspective(1000px) rotateY(${x}deg) rotateX(${-y}deg)`;

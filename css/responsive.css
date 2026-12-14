@@ -6,6 +6,17 @@ html {
     -webkit-text-size-adjust: 100%;
     -moz-text-size-adjust: 100%;
     text-size-adjust: 100%;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+section {
+    overflow-x: clip;
 }
 
 .container {
@@ -16,68 +27,110 @@ html {
 
 @media (max-width: 575px) {
     .container {
-        padding-left: 15px;
-        padding-right: 15px;
+        padding-left: 14px;
+        padding-right: 14px;
     }
 }
 
-
-
+/* ===== TOP BAR & BANNER ===== */
 @media (max-width: 991px) {
     .top-bar {
-        padding: 10px 0;
+        padding: 7px 0;
         font-size: 12px;
     }
-    
+
     .top-bar .row {
         flex-direction: column;
-        gap: 5px;
+        gap: 4px;
     }
-    
+
     .top-bar .col-md-6 {
         text-align: center !important;
         width: 100%;
     }
-    
+
     .top-bar .info-left,
     .top-bar .social-right {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 8px;
     }
-    
+
     .top-bar .separator {
         display: none;
     }
-    
+
     .top-bar a i {
-        font-size: 14px;
+        font-size: 13px;
+    }
+
+    .subtitle-ball-effect {
+        font-size: 1.35rem;
+        gap: 10px;
+        margin: 4px 0;
+        padding: 8px 12px 4px;
+    }
+
+    .banner-logo-img {
+        height: 42px;
+    }
+}
+
+@media (max-width: 767px) {
+    .top-bar {
+        font-size: 11px;
+        padding: 5px 0;
+    }
+
+    .top-bar .mx-2 {
+        margin-left: 4px !important;
+        margin-right: 4px !important;
+    }
+
+    .subtitle-ball-effect {
+        font-size: 1rem;
+        gap: 8px;
+        margin: 2px 0;
+        padding: 6px 10px 2px;
+    }
+
+    .banner-logo-img {
+        height: 30px;
     }
 }
 
 @media (max-width: 575px) {
     .top-bar {
-        font-size: 10px;
-        padding: 6px 0;
+        font-size: 10.5px;
+        padding: 4px 0;
     }
-    
+
     .top-bar .info-left {
         gap: 5px;
     }
-    
+
     .top-bar .social-right a {
-        width: 28px;
-        height: 28px;
+        width: 26px;
+        height: 26px;
         font-size: 12px;
+    }
+
+    .subtitle-ball-effect {
+        font-size: 0.88rem;
+        gap: 6px;
+    }
+
+    .banner-logo-img {
+        height: 25px;
     }
 }
 
-
+/* ===== NAVBAR ===== */
 @media (max-width: 1199px) {
     .logo-img {
         max-height: 65px;
     }
-    
+
     .secondary-logo {
         height: 45px;
     }
@@ -85,134 +138,131 @@ html {
 
 @media (max-width: 991px) {
     .navbar-main {
-        padding: 10px 0;
+        padding: 8px 0;
     }
-    
+
     .navbar-main .container {
         flex-direction: row;
         flex-wrap: wrap;
         justify-content: space-between;
     }
-    
+
     .navbar-brand {
         margin-bottom: 0;
     }
-    
+
     .logo-img {
-        max-height: 55px;
+        max-height: 52px;
     }
-    
+
     .secondary-logo {
-        height: 35px;
+        height: 36px;
     }
-    
+
     .navbar-toggler {
-        padding: 6px 10px;
+        padding: 5px 9px;
         font-size: 0.85rem;
     }
-    
+
     .navbar-collapse {
         width: 100%;
-        margin-top: 12px;
-        padding-top: 12px;
-        border-top: 1px solid rgba(0,0,0,0.05);
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
     }
-    
+
     .navbar-nav {
         flex-direction: column;
         align-items: center;
         gap: 2px;
         width: 100%;
     }
-    
+
     .navbar-nav .nav-link {
-        padding: 8px 14px;
-        font-size: 0.8rem;
+        padding: 7px 12px;
+        font-size: 0.82rem;
         margin: 0;
         text-align: center;
         width: 100%;
         border-radius: 8px;
     }
-    
+
     .navbar-nav .nav-link:after {
         display: none;
     }
-    
+
     .navbar-nav .nav-link:hover {
-        background: rgba(255,82,3,0.08);
+        background: rgba(255, 82, 3, 0.08);
+        transform: none;
     }
-    
-    /* Dropdown en móvil */
+
     .navbar-nav .dropdown-menu {
         position: static !important;
         transform: none !important;
         width: 100%;
         border: none;
         box-shadow: none;
-        padding: 5px 0;
+        padding: 4px 0;
         background: #f8f9fa;
         border-radius: 8px;
-        margin-top: 5px;
+        margin-top: 4px;
         text-align: center;
     }
-    
+
     .navbar-nav .dropdown-menu .dropdown-item {
-        padding: 8px 15px;
-        font-size: 0.78rem;
+        padding: 7px 14px;
+        font-size: 0.8rem;
         text-align: center;
-    }
-    
-    .navbar-nav .dropdown-toggle::after {
-        float: right;
-        margin-top: 8px;
     }
 
     .navbar-collapse .d-flex {
         flex-direction: column;
         align-items: center;
-        gap: 10px;
+        gap: 8px;
         width: 100%;
-        margin-top: 10px;
-        padding-top: 10px;
-        border-top: 1px solid rgba(0,0,0,0.05);
+        margin-top: 8px;
+        padding-top: 8px;
+        border-top: 1px solid rgba(0, 0, 0, 0.06);
     }
-    
+
     .navbar-collapse .d-flex .btn {
         width: 100%;
         text-align: center;
-        padding: 10px 20px;
-        font-size: 0.8rem;
+        padding: 9px 18px;
+        font-size: 0.82rem;
+        margin-left: 0 !important;
+        margin-top: 0 !important;
     }
-    
+
     .secondary-logo {
         margin-left: 0 !important;
-        margin-top: 0;
-        height: 30px;
+        margin-top: 0 !important;
+        height: 36px;
     }
 }
 
 @media (max-width: 575px) {
     .logo-img {
-        max-height: 40px;
+        max-height: 44px;
     }
-    
+
     .navbar-nav .nav-link {
-        font-size: 0.7rem;
+        font-size: 0.78rem;
         padding: 6px 10px;
     }
-    
+
     .navbar-toggler {
         padding: 4px 8px;
-        font-size: 0.75rem;
+        font-size: 0.8rem;
     }
-    
+
     .navbar-collapse .d-flex .btn {
-        font-size: 0.7rem;
-        padding: 8px 16px;
+        font-size: 0.78rem;
+        padding: 8px 14px;
     }
-    
+
     .secondary-logo {
-        height: 25px;
+        height: 32px;
     }
 }
 
@@ -221,136 +271,143 @@ html {
 }
 
 .navbar-main.scrolled .logo-img {
-    max-height: 45px;
+    max-height: 44px;
 }
 
 @media (max-width: 575px) {
     .navbar-main.scrolled .logo-img {
-        max-height: 35px;
+        max-height: 38px;
     }
 }
 
-
+/* ===== HERO SLIDER (INICIO) ===== */
 @media (max-width: 1199px) {
     .swiper-slide {
-        height: 75vh;
-        min-height: 500px;
+        height: 70vh;
+        min-height: 460px;
     }
-    
+
     .hero-content h1 {
-        font-size: 3rem;
+        font-size: 2.8rem;
     }
 }
 
 @media (max-width: 991px) {
     .swiper-slide {
-        height: 65vh;
-        min-height: 400px;
+        height: 58vh;
+        min-height: 360px;
     }
-    
+
     .hero-content {
-        max-width: 90%;
-        padding: 0 15px;
+        max-width: 92%;
+        padding: 0 14px;
     }
-    
+
     .hero-content h1 {
-        font-size: 2.5rem;
-        margin-bottom: 12px;
+        font-size: 2.2rem;
+        margin-bottom: 10px;
     }
-    
+
     .hero-content p {
-        font-size: 1rem;
-        margin-bottom: 18px;
+        font-size: 0.95rem;
+        margin-bottom: 16px;
     }
-    
+
     .hero-buttons {
-        gap: 10px;
+        gap: 8px;
         flex-wrap: wrap;
     }
-    
+
     .hero-buttons .btn {
-        padding: 10px 22px !important;
-        font-size: 0.85rem !important;
+        padding: 9px 18px !important;
+        font-size: 0.82rem !important;
     }
 }
 
 @media (max-width: 767px) {
     .swiper-slide {
-        height: 55vh;
-        min-height: 320px;
+        height: 46vh;
+        min-height: 250px;
+        max-height: 360px;
     }
-    
+
     .hero-content {
         max-width: 100%;
         text-align: center;
+        padding: 0 10px;
     }
-    
+
     .hero-content h1 {
-        font-size: 1.8rem;
-        margin-bottom: 10px;
-        line-height: 1.3;
+        font-size: 1.55rem;
+        margin-bottom: 8px;
+        line-height: 1.25;
     }
-    
+
     .hero-content p {
-        font-size: 0.85rem;
-        margin-bottom: 15px;
+        font-size: 0.84rem;
+        margin-bottom: 12px;
     }
-    
+
     .hero-buttons {
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
         align-items: center;
         gap: 8px;
         width: 100%;
     }
-    
-    .hero-buttons .btn {
-        width: 100%;
+
+    .hero-buttons .btn,
+    .hero-buttons .btn-outline-custom {
+        width: auto !important;
         text-align: center;
-        padding: 10px 20px !important;
-        font-size: 0.8rem !important;
+        padding: 7px 14px !important;
+        font-size: 0.76rem !important;
     }
-    
+
     .hero-buttons .me-3 {
         margin-right: 0 !important;
     }
-    
+
     .swiper-button-next,
     .swiper-button-prev {
-        width: 30px;
-        height: 30px;
+        width: 28px;
+        height: 28px;
     }
-    
+
     .swiper-button-next:after,
     .swiper-button-prev:after {
-        font-size: 18px !important;
+        font-size: 16px !important;
     }
-    
+
     .swiper-pagination-bullet {
-        width: 8px;
-        height: 8px;
+        width: 7px;
+        height: 7px;
     }
 }
 
 @media (max-width: 575px) {
     .swiper-slide {
-        height: 50vh;
-        min-height: 280px;
+        height: 42vh;
+        min-height: 230px;
+        max-height: 310px;
     }
-    
+
     .hero-content h1 {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
     }
-    
+
     .hero-content p {
-        font-size: 0.75rem;
-        margin-bottom: 12px;
+        font-size: 0.78rem;
+        margin-bottom: 10px;
     }
-    
-    .hero-buttons .btn {
-        font-size: 0.7rem !important;
-        padding: 8px 16px !important;
+
+    .hero-buttons .btn,
+    .hero-buttons .btn-outline-custom {
+        font-size: 0.72rem !important;
+        padding: 6px 12px !important;
     }
-    
+
     .swiper-button-next,
     .swiper-button-prev {
         display: none !important;
@@ -359,41 +416,191 @@ html {
 
 @media (max-height: 500px) and (orientation: landscape) {
     .swiper-slide {
-        height: 85vh;
-        min-height: 300px;
+        height: 82vh;
+        min-height: 260px;
     }
-    
+
     .hero-content h1 {
-        font-size: 1.6rem;
+        font-size: 1.5rem;
     }
-    
+
     .hero-content p {
         font-size: 0.8rem;
         margin-bottom: 10px;
     }
-    
+
     .hero-buttons .btn {
         padding: 6px 14px !important;
-        font-size: 0.7rem !important;
+        font-size: 0.72rem !important;
     }
 }
 
+/* ===== PAGE HEADERS (TODAS LAS SUBPÁGINAS) ===== */
+@media (max-width: 991px) {
+    .page-header,
+    .contacto-header,
+    .productos-header,
+    .fabricacion-header,
+    .servicios-header,
+    .catalogo-header,
+    .galeria-fab-header,
+    .videos-header,
+    .oferta-header,
+    .entregas-header,
+    .galeria-header,
+    .fibra-header,
+    .procedimiento-header,
+    .privacy-header {
+        padding: 45px 0 !important;
+    }
 
+    .page-header h1,
+    .contacto-header h1,
+    .productos-header h1,
+    .fabricacion-header h1,
+    .servicios-header h1,
+    .catalogo-header h1,
+    .galeria-fab-header h1,
+    .videos-header h1,
+    .oferta-header h1,
+    .entregas-header h1,
+    .galeria-header h1,
+    .fibra-header h1,
+    .procedimiento-header h1,
+    .privacy-header h1 {
+        font-size: 2.2rem !important;
+    }
+}
 
+@media (max-width: 767px) {
+    .page-header,
+    .contacto-header,
+    .productos-header,
+    .fabricacion-header,
+    .servicios-header,
+    .catalogo-header,
+    .galeria-fab-header,
+    .videos-header,
+    .oferta-header,
+    .entregas-header,
+    .galeria-header,
+    .fibra-header,
+    .procedimiento-header,
+    .privacy-header {
+        padding: 28px 0 !important;
+    }
+
+    .page-header h1,
+    .contacto-header h1,
+    .productos-header h1,
+    .fabricacion-header h1,
+    .servicios-header h1,
+    .catalogo-header h1,
+    .galeria-fab-header h1,
+    .videos-header h1,
+    .oferta-header h1,
+    .entregas-header h1,
+    .galeria-header h1,
+    .fibra-header h1,
+    .procedimiento-header h1,
+    .privacy-header h1 {
+        font-size: 1.65rem !important;
+        margin-bottom: 6px;
+    }
+
+    .page-header .lead,
+    .contacto-header .lead,
+    .productos-header .lead,
+    .fabricacion-header .lead,
+    .servicios-header .lead,
+    .catalogo-header .lead,
+    .galeria-fab-header .lead,
+    .videos-header .lead,
+    .oferta-header .lead,
+    .entregas-header .lead,
+    .galeria-header .lead,
+    .fibra-header .lead,
+    .procedimiento-header .lead,
+    .privacy-header .lead {
+        font-size: 0.9rem !important;
+        margin-top: 6px !important;
+        margin-bottom: 8px;
+    }
+
+    .breadcrumb {
+        font-size: 0.8rem;
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 575px) {
+    .page-header,
+    .contacto-header,
+    .productos-header,
+    .fabricacion-header,
+    .servicios-header,
+    .catalogo-header,
+    .galeria-fab-header,
+    .videos-header,
+    .oferta-header,
+    .entregas-header,
+    .galeria-header,
+    .fibra-header,
+    .procedimiento-header,
+    .privacy-header {
+        padding: 22px 0 !important;
+    }
+
+    .page-header h1,
+    .contacto-header h1,
+    .productos-header h1,
+    .fabricacion-header h1,
+    .servicios-header h1,
+    .catalogo-header h1,
+    .galeria-fab-header h1,
+    .videos-header h1,
+    .oferta-header h1,
+    .entregas-header h1,
+    .galeria-header h1,
+    .fibra-header h1,
+    .procedimiento-header h1,
+    .privacy-header h1 {
+        font-size: 1.4rem !important;
+    }
+
+    .page-header .lead,
+    .contacto-header .lead,
+    .productos-header .lead,
+    .fabricacion-header .lead,
+    .servicios-header .lead,
+    .catalogo-header .lead,
+    .galeria-fab-header .lead,
+    .videos-header .lead,
+    .oferta-header .lead,
+    .entregas-header .lead,
+    .galeria-header .lead,
+    .fibra-header .lead,
+    .procedimiento-header .lead,
+    .privacy-header .lead {
+        font-size: 0.82rem !important;
+    }
+}
+
+/* ===== SECCIONES Y TIPOGRAFÍA GENERAL ===== */
 @media (max-width: 991px) {
     .py-5 {
-        padding-top: 40px !important;
-        padding-bottom: 40px !important;
+        padding-top: 34px !important;
+        padding-bottom: 34px !important;
     }
-    
+
     .section-title {
-        margin-bottom: 35px;
+        margin-bottom: 28px;
     }
-    
+
     .section-title h2 {
-        font-size: 2rem;
+        font-size: 1.85rem;
     }
-    
+
     .section-title .subtitle {
         font-size: 12px;
     }
@@ -401,293 +608,596 @@ html {
 
 @media (max-width: 767px) {
     .py-5 {
-        padding-top: 30px !important;
-        padding-bottom: 30px !important;
+        padding-top: 26px !important;
+        padding-bottom: 26px !important;
     }
-    
+
     .section-title {
-        margin-bottom: 25px;
+        margin-bottom: 20px;
     }
-    
+
     .section-title h2 {
-        font-size: 1.6rem;
+        font-size: 1.45rem;
+        margin-bottom: 12px;
     }
-    
+
     .section-title .subtitle {
         font-size: 11px;
         letter-spacing: 1px;
+        margin-bottom: 6px;
     }
-    
+
     .lead {
-        font-size: 1rem !important;
+        font-size: 0.95rem !important;
     }
-    
+
     .d-flex.align-items-center.mt-4 {
         flex-direction: column;
         text-align: center;
     }
-    
+
     .d-flex.align-items-center.mt-4 .ms-3 {
         margin-left: 0 !important;
         margin-top: 10px;
     }
-    
-    .btn-primary-custom {
-        padding: 10px 24px;
-        font-size: 0.85rem;
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 9px 20px;
+        font-size: 0.84rem;
     }
 }
 
 @media (max-width: 575px) {
-    .section-title h2 {
-        font-size: 1.3rem;
+    .py-5 {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
     }
-    
+
+    .section-title h2 {
+        font-size: 1.25rem;
+    }
+
     .section-title .subtitle {
         font-size: 10px;
     }
 }
 
-
+/* ===== SERVICIOS Y CLIENTES ===== */
 @media (max-width: 991px) {
     .service-img {
-        height: 200px;
+        height: 195px;
     }
-    
+
     .service-body {
-        padding: 20px;
+        padding: 18px;
     }
-    
+
     .service-body h4 {
-        font-size: 1.2rem;
+        font-size: 1.15rem;
+    }
+
+    .client-logos,
+    .client-logos-inner {
+        padding: 30px 0;
+    }
+
+    .client-item img {
+        max-height: 48px;
     }
 }
 
 @media (max-width: 767px) {
     .service-card {
-        margin-bottom: 20px;
+        margin-bottom: 16px;
+        border-radius: 14px;
     }
-    
+
     .service-img {
-        height: 180px;
+        height: 170px;
     }
-    
+
     .service-body {
         padding: 15px;
     }
-    
+
     .service-body h4 {
         font-size: 1rem;
+        margin-bottom: 6px;
     }
-    
+
     .service-body p {
-        font-size: 0.85rem;
+        font-size: 0.84rem;
+        margin-bottom: 10px;
     }
-    
+
     .service-body .btn {
-        padding: 8px 20px;
-        font-size: 0.75rem;
+        padding: 7px 18px;
+        font-size: 0.78rem;
     }
-}
 
-@media (max-width: 575px) {
-    .service-img {
-        height: 160px;
+    .client-logos,
+    .client-logos-inner {
+        padding: 20px 0;
     }
-    
-    .service-body h4 {
-        font-size: 0.9rem;
-    }
-    
-    .service-body p {
-        font-size: 0.75rem;
-    }
-}
 
-
-@media (max-width: 991px) {
-    .gallery-section {
-        padding: 50px 0;
-    }
-    
-    .gallery-item img {
-        height: 220px;
-    }
-}
-
-@media (max-width: 767px) {
-    .gallery-section {
-        padding: 30px 0;
-    }
-    
-    .gallery-filter {
-        margin-bottom: 20px;
-    }
-    
-    .filter-btn {
-        padding: 6px 14px;
-        font-size: 0.75rem;
-        margin: 3px;
-    }
-    
-    .gallery-item {
-        margin-bottom: 15px;
-    }
-    
-    .gallery-item img {
-        height: 180px;
-    }
-    
-    .gallery-overlay i {
-        font-size: 28px;
-    }
-}
-
-@media (max-width: 575px) {
-    .gallery-item img {
-        height: 150px;
-    }
-    
-    .filter-btn {
-        padding: 4px 10px;
-        font-size: 0.65rem;
-    }
-}
-
-
-
-@media (max-width: 991px) {
-    .client-logos {
-        padding: 40px 0;
-    }
-    
-    .client-item img {
-        max-height: 50px;
-    }
-}
-
-@media (max-width: 767px) {
-    .client-logos {
-        padding: 30px 0;
-    }
-    
     .client-item {
-        padding: 10px;
+        padding: 8px;
     }
-    
+
     .client-item img {
         max-height: 40px;
     }
 }
 
 @media (max-width: 575px) {
+    .service-img {
+        height: 150px;
+    }
+
+    .service-body h4 {
+        font-size: 0.95rem;
+    }
+
+    .service-body p {
+        font-size: 0.78rem;
+    }
+
     .client-item img {
-        max-height: 30px;
+        max-height: 32px;
     }
 }
 
+/* ===== CONTACTO (TARJETAS, FORMULARIO, MAPA, HORARIO) ===== */
 @media (max-width: 767px) {
-    .video-section .py-5 {
-        padding-top: 40px !important;
-        padding-bottom: 40px !important;
+    .info-card {
+        padding: 20px 16px;
+        border-radius: 16px;
     }
-    
-    .video-section h2 {
-        font-size: 1.6rem !important;
-    }
-    
-    .video-section p {
-        font-size: 0.9rem;
-    }
-    
-    .video-section .btn {
-        padding: 10px 24px;
-        font-size: 0.85rem;
-    }
-}
 
-@media (max-width: 575px) {
-    .video-section h2 {
-        font-size: 1.3rem !important;
-    }
-    
-    .video-section p {
-        font-size: 0.8rem;
-    }
-}
-
-
-@media (max-width: 767px) {
-    .whatsapp-float {
-        width: 50px;
-        height: 50px;
-        font-size: 26px;
-        bottom: 15px;
-        left: 15px;
-    }
-}
-
-@media (max-width: 575px) {
-    .whatsapp-float {
-        width: 45px;
-        height: 45px;
-        font-size: 22px;
-        bottom: 10px;
-        left: 10px;
-    }
-}
-
-
-@media (max-width: 991px) {
-    footer {
-        padding: 40px 0 20px;
-    }
-    
-    footer h5 {
-        margin-bottom: 15px;
-        font-size: 1.1rem;
-    }
-}
-
-@media (max-width: 767px) {
-    footer {
-        padding: 30px 0 15px;
-        text-align: center;
-    }
-    
-    footer h5 {
+    .info-icon {
+        width: 52px;
+        height: 52px;
         margin-bottom: 12px;
+    }
+
+    .info-icon i {
+        font-size: 22px;
+    }
+
+    .info-card h4 {
+        font-size: 1.02rem;
+        margin-bottom: 12px;
+        padding-bottom: 8px;
+    }
+
+    .contact-list {
+        gap: 8px;
+    }
+
+    .contact-item,
+    .contact-address {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+        gap: 10px;
+    }
+
+    .contact-divider {
+        margin: 10px 0;
+    }
+
+    .form-wrapper {
+        padding: 20px 16px !important;
+        border-radius: 16px !important;
+    }
+
+    .form-wrapper h2 {
+        font-size: 1.35rem;
+        margin-bottom: 8px !important;
+    }
+
+    .form-wrapper p {
+        font-size: 0.86rem;
+        margin-bottom: 14px !important;
+    }
+
+    .form-label {
+        font-size: 0.84rem;
+        margin-bottom: 4px;
+    }
+
+    .form-control {
+        padding: 9px 12px;
+        font-size: 0.88rem;
+        border-radius: 10px;
+    }
+
+    textarea#mensaje {
+        max-height: 110px;
+    }
+
+    .map-wrapper {
+        border-radius: 16px !important;
+    }
+
+    .map-wrapper .d-flex.p-4 {
+        padding: 14px 16px 0 !important;
+    }
+
+    .map-wrapper h3 {
+        font-size: 1.2rem;
+    }
+
+    .location-address {
+        padding: 6px 16px 0 !important;
+        font-size: 0.8rem !important;
+        margin-bottom: 8px;
+    }
+
+    #map {
+        height: 250px !important;
+    }
+
+    .map-wrapper .p-4.text-center {
+        padding: 12px 16px !important;
+    }
+
+    .horario-section h2 {
+        font-size: 1.4rem;
+        margin-bottom: 14px !important;
+        padding-bottom: 10px;
+    }
+
+    .horario-card {
+        padding: 12px 14px !important;
+        border-radius: 14px !important;
+    }
+
+    .horario-card .d-flex {
+        padding: 8px 4px;
+        font-size: 0.86rem;
+    }
+
+    .horario-card i {
         font-size: 1rem;
     }
-    
-    footer p {
+
+    .horario-section .mt-5 {
+        margin-top: 1.75rem !important;
+    }
+
+    .horario-section h4 {
+        font-size: 1.05rem;
+        margin-bottom: 12px !important;
+    }
+
+    .horario-section .col-md-6 {
+        text-align: center !important;
+    }
+}
+
+@media (max-width: 575px) {
+    #map {
+        height: 220px !important;
+    }
+
+    .horario-section h2 {
+        font-size: 1.25rem;
+    }
+}
+
+/* ===== PRODUCTOS, GALERÍAS, VIDEOS Y FIBRA ===== */
+@media (max-width: 991px) {
+    .gallery-section,
+    .galeria-grid-section {
+        padding: 36px 0;
+    }
+
+    .gallery-item img,
+    .fibra-item img,
+    .team-img,
+    .gallery-card img {
+        height: 210px;
+    }
+}
+
+@media (max-width: 767px) {
+    .filtros-section,
+    .filtros-galeria,
+    .filtros-videos {
+        padding: 10px 0;
+    }
+
+    .gallery-filter,
+    .product-filters,
+    .gallery-filters,
+    .video-filters {
+        margin-bottom: 14px;
+    }
+
+    .filter-btn,
+    .filter-prod-btn,
+    .filter-galeria-btn,
+    .filter-video-btn,
+    .btn-filtro {
+        padding: 5px 12px;
+        font-size: 0.76rem;
+        margin: 3px;
+    }
+
+    .product-card,
+    .video-card,
+    .fibra-item,
+    .gallery-item {
+        margin-bottom: 14px;
+        border-radius: 14px;
+    }
+
+    .product-img {
+        height: 160px;
+    }
+
+    .product-body {
+        padding: 14px;
+    }
+
+    .product-body h3 {
+        font-size: 1.05rem;
+    }
+
+    .product-description {
+        font-size: 0.82rem;
+    }
+
+    .btn-pdf,
+    .btn-cotizar {
+        padding: 7px 12px;
+        font-size: 0.78rem;
+    }
+
+    .gallery-section,
+    .galeria-grid-section {
+        padding: 24px 0;
+    }
+
+    .gallery-item img,
+    .fibra-item img,
+    .team-img,
+    .gallery-card img,
+    .video-thumbnail {
+        height: 175px;
+    }
+
+    .gallery-overlay i {
+        font-size: 26px;
+    }
+
+    .video-info {
+        padding: 14px;
+    }
+
+    .video-info h4,
+    .video-info h5 {
+        font-size: 0.98rem;
+    }
+
+    .modal-body[style*="80vh"],
+    #pdfViewer[style*="80vh"] {
+        height: 62vh !important;
+    }
+
+    #modalImage[style*="80vh"] {
+        max-height: 65vh !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .product-img {
+        height: 140px;
+    }
+
+    .gallery-item img,
+    .fibra-item img,
+    .team-img,
+    .gallery-card img,
+    .video-thumbnail {
+        height: 150px;
+    }
+
+    .filter-btn,
+    .filter-prod-btn,
+    .filter-galeria-btn,
+    .filter-video-btn,
+    .btn-filtro {
+        padding: 4px 10px;
+        font-size: 0.72rem;
+    }
+}
+
+/* ===== NOSOTROS, NORMATIVAS, PROCEDIMIENTO, OFERTA Y AVISO ===== */
+@media (max-width: 767px) {
+    .value-card,
+    .normativa-item,
+    .procedimiento-card,
+    .tecnica-card,
+    .documento-card,
+    .razon-card,
+    .postulacion-card,
+    .valor-card,
+    .fab-card,
+    .servicio-card {
+        padding: 18px 14px;
+        border-radius: 14px;
+    }
+
+    .value-icon,
+    .razon-icon {
+        width: 52px;
+        height: 52px;
+        margin-bottom: 12px;
+    }
+
+    .value-icon i,
+    .razon-icon i {
+        font-size: 22px;
+    }
+
+    .normativa-icon,
+    .card-icon {
+        width: 46px;
+        height: 46px;
+    }
+
+    .normativa-icon i,
+    .card-icon i {
+        font-size: 20px;
+    }
+
+    .stat-card {
+        padding: 14px 10px;
+    }
+
+    .stat-number {
+        font-size: 1.55rem;
+    }
+
+    .documento-card i {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    .tabla-resumen th,
+    .tabla-resumen td {
+        padding: 8px 10px;
+        font-size: 0.78rem;
+    }
+
+    .paso-numero {
+        width: 32px;
+        height: 32px;
         font-size: 0.85rem;
     }
-    
+
+    .valores-section .valor-card i {
+        font-size: 28px !important;
+    }
+
+    .postulacion-card i.fa-paper-plane {
+        font-size: 34px !important;
+    }
+
+    .privacy-card-header,
+    .privacy-sidebar-card {
+        padding: 18px 14px;
+    }
+
+    .accordion-button {
+        padding: 12px 14px;
+        font-size: 0.9rem;
+    }
+
+    .accordion-body {
+        padding: 12px 14px;
+        font-size: 0.85rem;
+    }
+
+    .video-section h2,
+    .cta-procedimiento h3,
+    .cta-fabricacion h3,
+    .cta-entregas h3,
+    .cta-videos h3,
+    .fibra-cta h3 {
+        font-size: 1.35rem !important;
+    }
+}
+
+/* ===== BOTÓN FLOTANTE WHATSAPP ===== */
+@media (max-width: 767px) {
+    .whatsapp-float {
+        width: 48px;
+        height: 48px;
+        font-size: 25px;
+        bottom: 14px;
+        left: 14px;
+    }
+}
+
+@media (max-width: 575px) {
+    .whatsapp-float {
+        width: 44px;
+        height: 44px;
+        font-size: 22px;
+        bottom: 12px;
+        left: 12px;
+    }
+}
+
+/* ===== FOOTER ===== */
+@media (max-width: 991px) {
+    footer {
+        padding: 32px 0 18px;
+    }
+
+    footer h5 {
+        margin-bottom: 12px;
+        font-size: 1.05rem;
+    }
+}
+
+@media (max-width: 767px) {
+    footer {
+        padding: 24px 0 14px;
+        text-align: center;
+    }
+
+    footer .mb-4 {
+        margin-bottom: 16px !important;
+    }
+
+    footer .col-md-6 {
+        width: 100%;
+        text-align: center !important;
+        margin-top: 8px;
+    }
+
+    footer h5 {
+        margin-bottom: 8px;
+        font-size: 0.98rem;
+    }
+
+    footer p {
+        font-size: 0.82rem;
+        margin-bottom: 6px;
+    }
+
     footer .list-unstyled {
         text-align: center;
     }
-    
+
+    footer .list-unstyled li {
+        margin-bottom: 4px;
+    }
+
     .social-links {
         justify-content: center;
     }
-    
+
     .social-links a {
         width: 32px;
         height: 32px;
-        font-size: 0.8rem;
+        font-size: 0.82rem;
     }
 }
 
 @media (max-width: 575px) {
     footer p {
-        font-size: 0.75rem;
+        font-size: 0.78rem;
     }
-    
+
     footer h5 {
-        font-size: 0.9rem;
+        font-size: 0.92rem;
     }
-    
+
     footer .list-unstyled li a {
         font-size: 0.8rem;
     }
