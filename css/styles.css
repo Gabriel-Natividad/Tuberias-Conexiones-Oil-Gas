@@ -536,12 +536,27 @@ footer a:hover {
     color: var(--dark);
     text-align: center;
     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 6px 0;
+    padding: 12px 12px 4px;
 }
 
 .ball-word {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
     font-size: 2rem;
     animation: ballWordBounce 2s ease-in-out infinite;
+}
+
+.banner-logo-img {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+    display: block;
 }
 
 .ball-word:last-child {
@@ -564,6 +579,8 @@ footer a:hover {
 }
 
 @media (max-width: 768px) {
+    .subtitle-ball-effect { font-size: 1.3rem; gap: 8px; }
+    .banner-logo-img { height: 40px; }
     .hero-content h1 { font-size: 2.2rem; }
     .section-title h2 { font-size: 1.8rem; }
     .navbar-main.scrolled { padding: 5px 0; }
@@ -617,3 +634,4 @@ footer a:hover {
         padding: 8px 16px;
     }
 }
+

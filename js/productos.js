@@ -86,7 +86,7 @@ const productos = [
         categoria: "accesorios",
         descripcion: "Empaques de anillos para bridas (rtj) de acero inoxidable tipo 316 en forma oval y octagonal...",
         imagen: "images/productos/valvula-bola.png",
-        pdf: "pdf/docs/anillos.pdf"
+        pdf: "pdf/docs/empaques.pdf"
     },
 
     {
@@ -103,7 +103,7 @@ const productos = [
         categoria: "accesorios",
         descripcion: "En clase 150#, 300#, 600# y 900# rf, cumplen con el ansi b 16.5 para diámetros de ½” – 24” y ansi b16.47 ...",
         imagen: "images/productos/accesorio-brida.png",
-        pdf: "pdf/docs/ficha11.pdf"
+        pdf: "pdf/docs/ficha-bridas.pdf"
     },
     {
         id: 15,

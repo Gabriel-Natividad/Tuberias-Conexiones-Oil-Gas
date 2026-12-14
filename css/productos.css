@@ -305,7 +305,6 @@
         padding: 8px 16px;
     }
 }
-
 .world-cup-banner {
     background: linear-gradient(135deg, #1a3a2e 0%, #2d5a4a 40%, #1a3a2e 100%);
     padding: 15px 0;
@@ -350,7 +349,6 @@
     position: relative;
     z-index: 2;
 }
-
 
 .stadium-effect {
     display: flex;

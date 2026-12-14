@@ -14,6 +14,7 @@
     margin: 0 auto;
 }
 
+/* ===== NUEVOS ESTILOS PARA TARJETAS DE CONTACTO ===== */
 .info-card {
     background: white;
     border-radius: 20px;
@@ -52,6 +53,7 @@
     padding-bottom: 12px;
 }
 
+/* Lista de contactos */
 .contact-list {
     display: flex;
     flex-direction: column;
@@ -135,6 +137,7 @@
     line-height: 1.5;
 }
 
+/* ===== FORMULARIO ===== */
 .form-wrapper {
     transition: var(--transition);
 }
@@ -161,6 +164,7 @@
     z-index: 1;
 }
 
+/* ===== REDES SOCIALES ===== */
 .btn-social {
     display: inline-flex;
     align-items: center;
@@ -191,6 +195,7 @@
     color: white;
 }
 
+/* ===== HORARIO ===== */
 .horario-card {
     transition: all 0.3s ease;
     border: none;
@@ -244,6 +249,7 @@
     margin-top: 20px;
 }
 
+/* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
     .contacto-header h1 {
         font-size: 2rem;
@@ -314,18 +320,7 @@
     align-items: center;
 }
 
-.btn-group .btn-outline-primary {
-    border-color: #ff5203;
-    color: #ff5203;
-    font-weight: 500;
-    transition: all 0.3s ease;
-}
-.btn-group .btn-outline-primary:hover,
-.btn-group .btn-outline-primary.active-location {
-    background-color: #ff5203;
-    border-color: #ff5203;
-    color: white;
-}
+/* Ubicación y mapa */
 .btn-maps {
     display: inline-block;
     margin-top: 12px;
@@ -350,6 +345,7 @@
     font-size: 0.85rem;
     transition: all 0.3s ease;
 }
+
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -452,7 +448,6 @@
     z-index: 2;
 }
 
-
 .stadium-effect {
     display: flex;
     gap: 8px;
@@ -481,6 +476,7 @@
         transform: scale(0.5);
     }
 }
+
 .subtitle-ball-effect {
     font-size: 1.8rem;
     font-weight: 600;

@@ -1,25 +1,15 @@
 const NUMERO_WHATSAPP = "5219933959392";
 
-const locations = {
-    office: {
-        lat: 17.9869,
-        lng: -92.9304,
-        name: "Oficinas - Tuberías y Conexiones Oil & Gas",
-        address: "Periférico Carlos Pellicer Cámara No. 619, Col. Miguel Hidalgo, Villahermosa, Tabasco",
-        mapsUrl: "https://maps.google.com/?q=Periférico+Carlos+Pellicer+Cámara+619+Villahermosa"
-    },
-    workshop: {
-        lat: 17.9814,
-        lng: -92.9257,
-        name: "Taller - Tuberías y Conexiones Oil & Gas",
-        address: "Andrés Quintana Roo Lote 39-B MZ 39, Nuevo Invitab, Villahermosa, Tabasco. C.P. 86126",
-        mapsUrl: "https://maps.google.com/?q=Andrés+Quintana+Roo+39+Nuevo+Invitab+Villahermosa"
-    }
+const officeLocation = {
+    lat: 17.985595211640703,
+    lng: -92.96882691688673,
+    name: "Oficinas - Tuberías y Conexiones Oil & Gas",
+    address: "Frente a PYLSA, Perif. Carlos Pellicer Cámara 681-int 1, Miguel Hidalgo 2a Secc, 86127 Villahermosa, Tab.",
+    mapsUrl: "https://maps.app.goo.gl/hwqbXNhfCMgJuw8NA"
 };
 
 let currentMap = null;
 let currentMarker = null;
-let currentLocation = 'office';
 
 function enviarWhatsApp(event) {
     event.preventDefault();
@@ -82,13 +72,21 @@ function mostrarMensaje(mensaje, tipo) {
 }
 
 function initMap() {
-    const location = locations[currentLocation];
-    
     if (currentMap) {
         currentMap.remove();
     }
+
+    const addressElement = document.getElementById('locationAddress');
+    if (addressElement) {
+        addressElement.textContent = officeLocation.address;
+    }
+
+    const directionLink = document.getElementById('mapsDirectionLink');
+    if (directionLink) {
+        directionLink.href = officeLocation.mapsUrl;
+    }
     
-    currentMap = L.map('map').setView([location.lat, location.lng], 16);
+    currentMap = L.map('map').setView([officeLocation.lat, officeLocation.lng], 16);
     
     L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> & CartoDB',
@@ -99,78 +97,16 @@ function initMap() {
     const markerIcon = L.divIcon({
         html: `<i class="fas fa-map-marker-alt" style="font-size: 40px; color: #ff5203; text-shadow: 0 2px 5px rgba(0,0,0,0.2);"></i>`,
         iconSize: [40, 40],
+        iconAnchor: [20, 40],
+        popupAnchor: [0, -40],
         className: 'custom-marker'
     });
     
-    currentMarker = L.marker([location.lat, location.lng], { icon: markerIcon }).addTo(currentMap);
+    currentMarker = L.marker([officeLocation.lat, officeLocation.lng], { icon: markerIcon }).addTo(currentMap);
     currentMarker.bindPopup(`
-        <strong>${location.name}</strong><br>
-        ${location.address}
+        <strong>${officeLocation.name}</strong><br>
+        ${officeLocation.address}
     `).openPopup();
-}
-
-function switchLocation(locationKey) {
-    currentLocation = locationKey;
-    const location = locations[locationKey];
-
-    const addressElement = document.getElementById('locationAddress');
-    if (addressElement) {
-        addressElement.textContent = location.address;
-    }
-    
-    const directionLink = document.getElementById('mapsDirectionLink');
-    if (directionLink) {
-        directionLink.href = location.mapsUrl;
-    }
-    
-    if (currentMap) {
-        currentMap.setView([location.lat, location.lng], 16);
-        if (currentMarker) {
-            currentMarker.setLatLng([location.lat, location.lng]);
-            currentMarker.bindPopup(`
-                <strong>${location.name}</strong><br>
-                ${location.address}
-            `).openPopup();
-        }
-    }
-   
-    const btns = document.querySelectorAll('[data-location]');
-    btns.forEach(btn => {
-        if (btn.getAttribute('data-location') === locationKey) {
-            btn.classList.add('active-location');
-        } else {
-            btn.classList.remove('active-location');
-        }
-    });
-}
-
-function initLocationButtons() {
-    const mapBtns = document.querySelectorAll('.map-wrapper [data-location]');
-    mapBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            const location = btn.getAttribute('data-location');
-            if (location && locations[location]) {
-                switchLocation(location);
-            }
-        });
-    });
-    
-    const cardBtns = document.querySelectorAll('.info-card .btn-maps');
-    cardBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            const location = btn.getAttribute('data-location');
-            if (location && locations[location]) {
-                switchLocation(location);
-                
-                const mapSection = document.querySelector('.map-wrapper');
-                if (mapSection) {
-                    mapSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-            }
-        });
-    });
 }
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -178,7 +114,6 @@ document.addEventListener('DOMContentLoaded', function() {
     
     if (document.getElementById('map')) {
         initMap();
-        initLocationButtons();
     }
     
     const form = document.getElementById('contactForm');

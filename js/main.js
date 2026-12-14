@@ -6,6 +6,18 @@ const heroSlides = [
         description:"",
     },
     {
+        image: "images/gas/14.png",
+        title:"",
+        subtitle:"",
+        description:"",
+    },
+    {
+        image: "images/gas/15.png",
+        title:"",
+        subtitle:"",
+        description:"",
+    },
+    {
         image: "images/gas/11.png",
         title: "Oil & Gas Services",
         subtitle: "Especialistas en Alta Presión, Fluidos, Gas y Vapor",
@@ -82,6 +94,24 @@ const heroSlides = [
         title: "Operaciones Industriales",
         subtitle: "Seguridad y Calidad",
         description: "Experiencia comprobada en proyectos industriales y energéticos."
+    },
+     {
+        image: "images/gas/16.png",
+        title:"",
+        subtitle:"",
+        description:"",
+    },
+    {
+        image: "images/gas/17.png",
+        title:"",
+        subtitle:"",
+        description:"",
+    },
+    {
+        image: "images/gas/18.png",
+        title:"",
+        subtitle:"",
+        description:"",
     },
     {
         image:"images/logo2.png",
