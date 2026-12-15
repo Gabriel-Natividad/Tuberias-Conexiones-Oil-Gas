@@ -14,6 +14,17 @@ const galeriaEntregas = [
     { id: 13, img: "images/entregas/13.jpeg", category: "suministro", titulo: "13", especificacion: ""},
     { id: 14, img: "images/entregas/14.jpeg", category: "suministro", titulo: "14", especificacion: ""},
     { id: 15, img: "images/entregas/15.jpeg", category: "suministro", titulo: "15", especificacion: ""},
+    { id: 16, img: "images/entregas/16.jpeg", category: "suministro", titulo: "16", especificacion: ""},
+    { id: 17, img: "images/entregas/17.jpeg", category: "suministro", titulo: "17", especificacion: ""},
+    { id: 18, img: "images/entregas/18.jpeg", category: "suministro", titulo: "18", especificacion: ""},
+    { id: 19, img: "images/entregas/19.jpeg", category: "suministro", titulo: "19", especificacion: ""},
+    { id: 20, img: "images/entregas/20.jpeg", category: "suministro", titulo: "20", especificacion: ""},
+    { id: 21, img: "images/entregas/21.jpeg", category: "suministro", titulo: "21", especificacion: ""},
+    { id: 22, img: "images/entregas/22.jpeg", category: "suministro", titulo: "22", especificacion: ""},
+    { id: 23, img: "images/entregas/23.jpeg", category: "suministro", titulo: "23", especificacion: ""},
+    { id: 24, img: "images/entregas/24.jpeg", category: "suministro", titulo: "24", especificacion: ""},
+    { id: 25, img: "images/entregas/25.jpeg", category: "suministro", titulo: "25", especificacion: ""},
+    { id: 26, img: "images/entregas/26.jpeg", category: "suministro", titulo: "26", especificacion: ""},
 ];
 
 let currentGallery = galeriaEntregas;
