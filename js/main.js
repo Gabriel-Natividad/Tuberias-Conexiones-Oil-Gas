@@ -1,21 +1,64 @@
 const heroSlides = [
     {
         image: "images/favicon2.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
+        image: "images/hero/01-uniones-naranja-negro.png",
+        title: "Uniones de Golpe Fig. 602",
+        subtitle: "Alta Presión 6000 PSI",
+        description: "Acoplamientos industriales en acero forjado listos para entrega inmediata en caja de madera."
+    },
+    {
+        image: "images/hero/02-conector-bridado-rojo.png",
+        title: "Conexiones Bridadas y Roscadas",
+        subtitle: "Acabado Anticorrosivo",
+        description: "Fabricación y recubrimiento industrial para líneas de alta exigencia y sistemas contra incendio."
+    },
+    {
+        image: "images/hero/03-tuberias-rojas-taller.png",
+        title: "Líneas y Spools en Serie",
+        subtitle: "Control de Calidad en Taller",
+        description: "Carretes de tubería con uniones de golpe y esmalte epóxico rojo listos para operación."
+    },
+    {
+        image: "images/hero/04-uniones-amarillo-negro.png",
+        title: "Acoplamientos de Alta Resistencia",
+        subtitle: "Suministro Industrial",
+        description: "Stock de uniones roscadas para mantenimiento, perforación y sistemas de alta presión."
+    },
+    {
+        image: "images/hero/05-carga-tuberia-campo.png",
+        title: "Logística y Entrega en Sitio",
+        subtitle: "Villahermosa y Todo México",
+        description: "Maniobras seguras de carga y despacho de tubería de gran diámetro con personal calificado."
+    },
+    {
+        image: "images/hero/06-uniones-azules.png",
+        title: "Uniones de Golpe 2000 CWP",
+        subtitle: "Amplia Disponibilidad",
+        description: "Conexiones industriales en diversas figuras y diámetros para conducción de fluidos."
+    },
+    {
+        image: "images/hero/07-carretes-acero.png",
+        title: "Carretes y Suministro Especial",
+        subtitle: "Empaque Certificado",
+        description: "Material protegido y flejado en tarima de madera para traslados industriales seguros."
+    },
+    // ===== IMÁGENES ANTERIORES =====
+    {
         image: "images/gas/14.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
         image: "images/gas/15.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
         image: "images/gas/11.png",
@@ -95,29 +138,29 @@ const heroSlides = [
         subtitle: "Seguridad y Calidad",
         description: "Experiencia comprobada en proyectos industriales y energéticos."
     },
-     {
+    {
         image: "images/gas/16.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
         image: "images/gas/17.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
         image: "images/gas/18.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        title: "",
+        subtitle: "",
+        description: ""
     },
     {
-        image:"images/logo2.png",
-        title:"",
-        subtitle:"",
-        description:"",
+        image: "images/logo2.png",
+        title: "",
+        subtitle: "",
+        description: ""
     }
 ];
 
@@ -189,7 +232,7 @@ function renderHero() {
 
 function renderServices() {
     const container = document.getElementById('servicesContainer');
-    if(container) {
+    if (container) {
         container.innerHTML = services.map((s, index) => {
             let linkHref = 'javascript:void(0);';
             let linkOnClick = '';
@@ -219,7 +262,7 @@ function renderServices() {
 
 function renderClients() {
     const row = document.getElementById('clientsRow');
-    if(row) {
+    if (row) {
         row.innerHTML = clients.map(c => `
             <div class="col-md-2 col-4 client-item" data-aos="flip-up" data-aos-delay="100">
                 <img src="${c}" alt="cliente" class="img-fluid">
@@ -252,8 +295,10 @@ window.addEventListener('scroll', function() {
 
 window.addEventListener('scroll', function() {
     const nav = document.getElementById('mainNav');
-    if (window.scrollY > 100) nav.classList.add('scrolled');
-    else nav.classList.remove('scrolled');
+    if (nav) {
+        if (window.scrollY > 100) nav.classList.add('scrolled');
+        else nav.classList.remove('scrolled');
+    }
 });
 
 window.addEventListener('load', function() {
