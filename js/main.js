@@ -1,6 +1,6 @@
 const heroSlides = [
     {
-        image: "images/favicon2.png",
+        image: "images/favicon.png",
         title: "Tuberias y Conexiones Oil & Gas",
         subtitle: "",
         description: ""
@@ -46,6 +46,12 @@ const heroSlides = [
         title: "Carretes y Suministro de Tubing",
         subtitle: "Empaque Certificado",
         description: "Material protegido y flejado en tarima de madera para traslados industriales seguros."
+    },
+    {
+        image: "images/hero/welsolder.jpeg",
+        title: "Welsolder",
+        subtitle: "Soldadura de Alta Calidad",
+        description: "Servicios de soldadura industrial para tuberías y conexiones de alta presión."
     },
     // ===== IMÁGENES ANTERIORES =====
     {
@@ -157,7 +163,7 @@ const heroSlides = [
         description: ""
     },
     {
-        image: "images/logo2.png",
+        image: "images/logo.png",
         title: "Oil & Gas Services",
         subtitle: "",
         description: ""
