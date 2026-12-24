@@ -1,7 +1,7 @@
 const heroSlides = [
     {
         image: "images/favicon2.png",
-        title: "",
+        title: "Tuberias y Conexiones Oil & Gas",
         subtitle: "",
         description: ""
     },
@@ -13,13 +13,13 @@ const heroSlides = [
     },
     {
         image: "images/hero/02-conector-bridado-rojo.png",
-        title: "Conexiones Bridadas y Roscadas",
+        title: "Conexiones, Bridadas, Roscadas y Fabricación",
         subtitle: "Acabado Anticorrosivo",
         description: "Fabricación y recubrimiento industrial para líneas de alta exigencia y sistemas contra incendio."
     },
     {
         image: "images/hero/03-tuberias-rojas-taller.png",
-        title: "Líneas y Spools en Serie",
+        title: "Fabricacion de Tuberias de 2 FIG 1502",
         subtitle: "Control de Calidad en Taller",
         description: "Carretes de tubería con uniones de golpe y esmalte epóxico rojo listos para operación."
     },
@@ -43,20 +43,20 @@ const heroSlides = [
     },
     {
         image: "images/hero/07-carretes-acero.png",
-        title: "Carretes y Suministro Especial",
+        title: "Carretes y Suministro de Tubing",
         subtitle: "Empaque Certificado",
         description: "Material protegido y flejado en tarima de madera para traslados industriales seguros."
     },
     // ===== IMÁGENES ANTERIORES =====
     {
         image: "images/gas/14.png",
-        title: "",
+        title: "Fabricacion de Spulls",
         subtitle: "",
         description: ""
     },
     {
         image: "images/gas/15.png",
-        title: "",
+        title: "Fabricacion de Carretes",
         subtitle: "",
         description: ""
     },
@@ -140,25 +140,25 @@ const heroSlides = [
     },
     {
         image: "images/gas/16.png",
-        title: "",
+        title: "Aplicacion de Soldadura",
         subtitle: "",
         description: ""
     },
     {
         image: "images/gas/17.png",
-        title: "",
+        title: "Fabricacion de Enrrejados y Estructuras",
         subtitle: "",
         description: ""
     },
     {
         image: "images/gas/18.png",
-        title: "",
+        title: "Fabricacion de Crossovers",
         subtitle: "",
         description: ""
     },
     {
         image: "images/logo2.png",
-        title: "",
+        title: "Oil & Gas Services",
         subtitle: "",
         description: ""
     }
